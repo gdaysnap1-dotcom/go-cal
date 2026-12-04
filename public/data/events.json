@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "lastSuccess": "2026-12-03T20:56:17.604580+00:00",
-  "lastAttempt": "2026-12-03T20:56:17.604580+00:00",
+  "lastSuccess": "2026-12-04T01:06:26.723189+00:00",
+  "lastAttempt": "2026-12-04T01:06:26.723189+00:00",
   "state": "ok",
   "sources": {
     "primary": {
       "ok": true,
       "count": 73,
       "url": "https://raw.githubusercontent.com/zhenga8533/leak-duck/data/events.json",
-      "checkedAt": "2026-12-03T20:56:17.604580+00:00"
+      "checkedAt": "2026-12-04T01:06:26.723189+00:00"
     },
     "secondary": {
       "ok": true,
       "count": 73,
       "url": "https://raw.githubusercontent.com/bigfoott/ScrapedDuck/data/events.json",
-      "checkedAt": "2026-12-03T20:56:17.604580+00:00"
+      "checkedAt": "2026-12-04T01:06:26.723189+00:00"
     }
   },
-  "translationPending": 41,
+  "translationPending": 25,
   "events": [
     {
       "id": "5de780338333810a",
@@ -57,7 +57,7 @@
       "firstSeen": "2026-10-24T06:29:59.796140+00:00",
       "updatedAt": "2026-10-24T06:29:59.796140+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "adidas × 포켓몬 컬렉션을 기념하는 시간제한 리서치가 전 세계의 참여 adidas 매장 및 판매점에서 제공됩니다.\n리서치 제공 기간은 현지 시간 2026년 9월 25일 오전 10시부터 2027년 1월 15일 오후 8시까지입니다.",
       "descriptionTranslation": {
@@ -4215,8 +4215,8 @@
       "conflicts": [],
       "firstSeen": "2026-10-24T06:29:59.796140+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "ended",
       "descriptionKo": "그림자 토네로스 화신폼이 2026년 11월 16일부터 12월 1일까지 매주 주말 별5 그림자 레이드에 등장합니다.",
       "descriptionTranslation": {
@@ -4337,7 +4337,7 @@
       "firstSeen": "2026-11-17T03:32:49.593609+00:00",
       "updatedAt": "2026-11-17T07:55:24.319838+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "Pokémon GO와 듀오링고가 협력합니다! 7일 동안 매일 Duolingo 레슨을 1회 이상 수강하고 Pokémon GO의 시간 제한 리서치에 사용할 수 있는 오퍼 코드를 받으세요. 리서치를 완료하여 XP, 별의 모래를 획득하고 특별한 배경을 가진 피카츄, 나옹, 썬더바, 루카리오를 만나보세요.\n기간 한정 Duolingo 퀘스트인 듀오의 포켓몬 파티는 2026년 11월 17일 화요일 오전 10시(일본 표준시, 11월 16일 월요일 오후 5시 태평양 표준시)에 시작됩니다.",
       "descriptionTranslation": {
@@ -4806,8 +4806,8 @@
       "conflicts": [],
       "firstSeen": "2026-10-24T06:29:59.796140+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "ended",
       "descriptionKo": "테오키스의 노말폼·디펜스폼·어택폼·스피드폼이 2026년 11월 25일부터 12월 1일까지 별5 레이드에 등장합니다. 레이드 보스는 현지 시간 오전 6시에 교체됩니다.\n11월 25일에는 현지 시간 오후 6시부터 오후 7시까지 네 가지 폼의 테오키스 레이드 아워도 진행됩니다.",
       "descriptionTranslation": {
@@ -4860,8 +4860,8 @@
       "conflicts": [],
       "firstSeen": "2026-10-24T06:29:59.796140+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "ended",
       "descriptionKo": "메가메타그로스가 현지 시간 2026년 11월 25일 오전 6시부터 12월 1일 오후 10시까지 메가 레이드에 등장합니다. 레이드 보스는 현지 시간 오전 6시에 교체됩니다.",
       "descriptionTranslation": {
@@ -5119,8 +5119,8 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "해무기가 Pokémon GO에 처음 등장하며, 메가 야도란이 처음으로 슈퍼 맥스 메가 레벨에 도달할 수 있습니다! 이벤트 테마의 야생 포켓몬과의 조우, 레이드, 필드 리서치와 함께 이벤트 GO 패스로 제공되는 보상과 보너스를 즐겨보세요.\n열대 파라다이스는 현지 시간 기준 2026년 12월 1일 화요일 오전 10시부터 12월 7일 월요일 오후 8시까지 진행됩니다.",
       "descriptionTranslation": {
@@ -5180,8 +5180,8 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "GO 패스: 12월에서 시간제 부화기를 사용하여 큐레무를 만나고 알을 부화시키세요!\n12월 GO 패스와 GO 패스 디럭스는 2026년 12월 1일 오전 10시부터 2027년 1월 5일 오전 10시(현지 시간)까지 이용하실 수 있습니다.",
       "descriptionTranslation": {
@@ -5485,8 +5485,8 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "Pokémon GO: 꿈꾸는 여행지에 오신 것을 환영합니다!\nPokémon GO에서 시즌은 특정 테마를 따르는 새로운 이벤트, 포켓몬 데뷔, 깜짝 선물이 있는 기간입니다. 시즌이 바뀔 때마다 여러분의 지역에 다른 포켓몬이 나타나고 알에서 부화하는 것을 볼 수 있습니다. 각 게임 내 시즌 동안 탐험하여 가능한 한 많은 다양한 포켓몬을 수집하고 훈련하세요! 또한 그렇게 하면서 특별한 보너스를 누릴 수 있습니다.",
       "descriptionTranslation": {
@@ -5538,8 +5538,8 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "슈퍼 리그: 메가 에디션, 하이퍼 리그: 메가 에디션, 마스터 리그: 메가 에디션은 2026년 12월 1일 오후 1시부터 2026년 12월 8일 오후 1시(태평양 표준시 기준)까지 진행됩니다.\n또한 트레이너는 승리 보상으로 별가루를 4배 더 받게 됩니다(세트 종료 보상은 여기에 포함되지 않습니다).\n- 참가하려면 포켓몬의 CP가 1,500 이하여야 합니다.\n- 메가진화한 포켓몬은 허용됩니다.\n- 참가하려면 포켓몬의 CP가 2,500 이하이어야 합니다.\n- 메가진화한 포켓몬은 허용됩니다.\n- CP 한도 없음.\n- 메가진화한 포켓몬은 허용됩니다.",
       "descriptionTranslation": {
@@ -5592,8 +5592,8 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "메가 야도란은 현지 시간 기준 2026년 12월 2일 오전 6시부터 2026년 12월 8일 오후 10시까지 메가 레이드에 등장합니다.\n레이드 보스는 현지 시간 오전 6시에 변경됩니다.",
       "descriptionTranslation": {
@@ -5646,8 +5646,8 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "레지기가스는 2026년 12월 2일부터 2026년 12월 8일까지 5성 레이드 배틀에 등장합니다.\n레이드 보스는 현지 시간 오전 6시에 변경됩니다.\n또한 12월 2일 현지 시간 오후 6시부터 오후 7시까지 레지드래고가 등장하는 레이드 아워가 진행됩니다.",
       "descriptionTranslation": {
@@ -5700,8 +5700,8 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "그림자 디아루가가 2026년 12월 2일부터 2027년 1월 5일까지 별 5개 그림자 레이드에 등장합니다.",
       "descriptionTranslation": {
@@ -5747,8 +5747,8 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "ended",
       "descriptionKo": null,
       "descriptionTranslation": {
@@ -5801,8 +5801,8 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "ended",
       "descriptionKo": null,
       "descriptionTranslation": {
@@ -5866,8 +5866,8 @@
       "conflicts": [],
       "firstSeen": "2026-11-26T08:18:26.194228+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "기가막스 인텔리온 맥스 배틀 데이 이벤트는 2026년 12월 5일 오후 2시부터 오후 5시(현지 시간)까지 진행됩니다.",
       "descriptionTranslation": {
@@ -5968,8 +5968,8 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "다이맥스 꾸지레옹은 2026년 12월 7일부터 2026년 12월 13일까지 맥스 배틀에 등장할 수 있습니다.\n이 다이맥스 포켓몬은 데이드림 데스티네이션 전역의 맥스 배틀에 등장할 수 있습니다. 맥스 배틀은 월요일 오전 6시부터 오후 9시(현지 시간)까지 이용할 수 있습니다.\n- 파워 스팟이 더 자주 새로 고침됩니다.\n- 주중 다른 요일과 비교해 월요일에는 추가 파워 스팟이 활성화됩니다.\n- 맥스 배틀은 다양한 다이맥스 포켓몬을 선보이기 위해 교체됩니다.\n2026년 12월 7일, 추천 다이맥스 포켓몬은 따라큐입니다.\n- 보르그",
       "descriptionTranslation": {
@@ -6136,8 +6136,8 @@
       "conflicts": [],
       "firstSeen": "2026-11-26T03:25:43.560208+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "Pokémon GO에서 포켓몬 챔피언 축하 이벤트를 통해 포켓몬 챔피언을 축하하세요! 이벤트 테마의 야생 포켓몬과의 조우, 특별한 배경을 가진 포켓몬이 등장하는 레이드, 이벤트 GO 패스, 포켓몬 홈에서 포켓몬 챔피언을 방문하기 위해 포켓몬을 보내는 것에 대한 선물을 찾아보세요.",
       "descriptionTranslation": {
@@ -6233,8 +6233,8 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "그레이트 리그: 메가 에디션과 마운틴 컵: 그레이트 리그 에디션은 2026년 12월 8일 오후 1시부터 2026년 12월 15일 오후 1시(태평양 표준시 기준)까지 진행됩니다.\n- 참가하려면 포켓몬의 CP가 1,500 이하이어야 합니다.\n- 메가진화한 포켓몬은 허용됩니다.\n- 참가하려면 포켓몬의 CP가 1,500 이하이어야 합니다.\n- 바위, 땅, 얼음, 강철 타입의 포켓몬만 참가할 수 있습니다.",
       "descriptionTranslation": {
@@ -6287,8 +6287,8 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "메가 팬텀은 현지 시간 기준 2026년 12월 9일 오전 6시부터 2026년 12월 15일 오후 10시까지 메가 레이드에 등장합니다.\n레이드 보스는 현지 시간 오전 6시에 변경됩니다.",
       "descriptionTranslation": {
@@ -6383,12 +6383,12 @@
       "conflicts": [],
       "firstSeen": "2026-11-26T03:25:43.560208+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
-      "descriptionKo": null,
+      "descriptionKo": "포켓몬 챔피언 축하 이벤트의 일환으로, 라티아스, 라티오스, 히드런, 코바르온, 테라키온, 비리디온, 레지엘키, 레지드라곤이 2026년 12월 9일부터 2026년 12월 15일까지 별 5개 레이드 배틀에 등장할 예정입니다. 이 포켓몬들은 시즌별 로테이션의 일부이며, 아직 일일 일정은 발표되지 않았습니다.\n특별 배경은 포켓몬 챔피언 축하 이벤트 기간(현지 시간 12월 14일 오후 8시 종료)에만 이용할 수 있습니다.\n레이드 보스는 현지 시간으로 오전 6시에 변경됩니다.\n또한 12월 9일 현지 시간 오후 6시부터 오후 7시까지 레이드 아워가 진행됩니다.",
       "descriptionTranslation": {
-        "state": "pending",
+        "state": "automatic",
         "sourceHash": "718e98dd7a17e75252b3dfb90bde62abb29aecf099477fdca7b184a59d5a65c6"
       },
       "bonusesKo": []
@@ -6474,8 +6474,8 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "레이드 아워는 현지 시간 오후 6시부터 오후 7시까지 진행될 예정입니다. 이번 레이드 보스는 아직 공개되지 않았습니다. 이 시간 동안 별 5개 레이드의 수가 증가합니다.",
       "descriptionTranslation": {
@@ -6528,8 +6528,8 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "포켓몬 스포트라이트 아워는 현지 시간 오후 6시에 1시간 동안 다른 포켓몬과 특별 보너스를 선보입니다.\n12월 10일: 특집 포켓몬은 스타비이며 특별 보너스는 포획 별의 모래 2배입니다.",
       "descriptionTranslation": {
@@ -6628,7 +6628,7 @@
       "firstSeen": "2026-10-24T06:29:59.796140+00:00",
       "updatedAt": "2026-10-24T06:29:59.796140+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "쌍둥이자리 유성우가 내리는 밤, 별빛 아래를 탐험하며 포켓몬 GO에서 메테노를 만나 보세요!\n이벤트는 현지 시간 2026년 12월 11일 오후 5시부터 12월 16일 오후 11시 59분까지 진행됩니다.",
       "descriptionTranslation": {
@@ -6912,7 +6912,7 @@
       "firstSeen": "2026-11-10T15:54:04.487408+00:00",
       "updatedAt": "2026-11-21T02:02:03.036829+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "2026년 커뮤니티 데이의 포켓몬이 연말 축제를 위해 돌아옵니다!\n올해가 거의 저물어 가고 있습니다. 올해 커뮤니티 데이 동안 모두가 즐겼던 모든 재미를 되돌아볼 때가 되었네요. 커뮤니티 데이를 놓치셨다면, 지금이 바로 따라잡을 기회입니다!\n2026년 마지막 커뮤니티 데이는 2026년 12월 12일 토요일과 12월 13일 일요일, 현지 시간 오후 2시부터 오후 5시까지 이틀에 걸쳐 진행됩니다.\n참고: 1일차와 2일차의 유일한 차이점은 야생에서 포켓몬이 더 자주 출현한다는 것입니다.",
       "descriptionTranslation": {
@@ -6969,12 +6969,12 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
-      "descriptionKo": null,
+      "descriptionKo": "다이맥스 이브이는 2026년 12월 14일부터 2026년 12월 20일까지 맥스 배틀에 등장할 수 있습니다.\n이 다이맥스 포켓몬은 데이드림 데스티네이션 전역의 맥스 배틀에 등장할 수 있습니다. 맥스 배틀은 월요일 오전 6시부터 오후 9시(현지 시간)까지 이용할 수 있습니다.\n- 파워 스팟이 더 자주 새로 고침됩니다.\n- 주중 다른 요일과 비교해 월요일에는 추가 파워 스팟이 활성화됩니다.\n- 맥스 배틀은 다양한 다이맥스 포켓몬이 등장하도록 교체됩니다.\n2026년 12월 14일, 특집 다이맥스 포켓몬은 이브이입니다.\n- 이브이",
       "descriptionTranslation": {
-        "state": "pending",
+        "state": "automatic",
         "sourceHash": "eb1f6fe484a8246f3971ccf55be4f6b229fcaaefc076d5e559c65b52b988023a"
       },
       "bonusesKo": []
@@ -7016,12 +7016,12 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
-      "descriptionKo": null,
+      "descriptionKo": "나만의 경로 선택 이벤트가 없는 주간에는 시간제 리서치를 통해 나만의 방식으로 Pokémon GO를 탐험할 수 있습니다!\n'나만의 경로 선택' 시간 제한 리서치 주간에는 탐험, 포획, 배틀 중 하나의 경로를 선택할 수 있습니다. 선택하신 경로에 따라 한 주 동안 진행되는 시간 제한 리서치 과제와 보너스가 달라집니다.\n다른 트레이너와는 다른 연구 기회를 가질 수 있습니다.",
       "descriptionTranslation": {
-        "state": "pending",
+        "state": "automatic",
         "sourceHash": "eea9e17df02411a41df6968d50955ab57fc3792bf6f56546c9104ff553cfb089"
       },
       "bonusesKo": []
@@ -7063,12 +7063,12 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
-      "descriptionKo": null,
+      "descriptionKo": "울트라 리그: 메가 에디션과 홀리데이 컵: 그레이트 리그 에디션은 2026년 12월 15일 오후 1시부터 2026년 12월 22일 오후 1시(태평양 표준시 기준)까지 진행됩니다.\n- 참가하려면 포켓몬의 CP가 2,500 이하여야 합니다.\n- 메가진화한 포켓몬은 허용됩니다.\n- 참가하려면 포켓몬의 CP가 1,500 이하이어야 합니다.\n- 노말, 풀, 전기, 비행, 얼음, 고스트 타입의 포켓몬만 참가할 수 있습니다.",
       "descriptionTranslation": {
-        "state": "pending",
+        "state": "automatic",
         "sourceHash": "6cf38b3174d20a32f8f9b9fae6babb0cd2c5d5f9951394cf61e1cd8a3b30b5f9"
       },
       "bonusesKo": []
@@ -7117,12 +7117,12 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
-      "descriptionKo": null,
+      "descriptionKo": "호우는 2026년 12월 16일부터 2026년 12월 22일까지 5성 레이드 배틀에 등장합니다.\n레이드 보스는 현지 시간으로 오전 6시에 변경됩니다.\n또한 12월 16일 오후 6시부터 오후 7시(현지 시간)까지 호오가 등장하는 레이드 아워가 진행됩니다.",
       "descriptionTranslation": {
-        "state": "pending",
+        "state": "automatic",
         "sourceHash": "f2120dff5f1a741930962069a55dfcd4896fd96104ce8ff78d7583fdb48f9a89"
       },
       "bonusesKo": []
@@ -7171,12 +7171,12 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
-      "descriptionKo": null,
+      "descriptionKo": "메가 스카모리는 2026년 12월 16일 오전 6시부터 2026년 12월 22일 오후 10시(현지 시간)까지 메가 레이드에 등장합니다.\n레이드 보스는 현지 시간으로 오전 6시에 변경됩니다.",
       "descriptionTranslation": {
-        "state": "pending",
+        "state": "automatic",
         "sourceHash": "4bd3e9b0c268660620b2ea12131a52e76d6b374281726821c6f5fef357fd12a2"
       },
       "bonusesKo": []
@@ -7218,12 +7218,12 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
-      "descriptionKo": null,
+      "descriptionKo": "호오가 등장하는 레이드 아워는 현지 시간 오후 6시부터 오후 7시까지 진행될 예정입니다. 이 시간 동안 별 5개 레이드가 더 많이 등장합니다.",
       "descriptionTranslation": {
-        "state": "pending",
+        "state": "automatic",
         "sourceHash": "a8da4a4ec85a1fb878268bf1d7015f6ec958bd6e5e8ee9f26ba4dd6f39cc2782"
       },
       "bonusesKo": []
@@ -7272,12 +7272,12 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
-      "descriptionKo": null,
+      "descriptionKo": "포켓몬 스포트라이트 아워는 현지 시간 오후 6시에 1시간 동안 다른 포켓몬과 특별 보너스를 선보입니다.\n12월 17일: 특집 포켓몬은 얼음땡이고 특별 보너스는 진화 XP 2배입니다.",
       "descriptionTranslation": {
-        "state": "pending",
+        "state": "automatic",
         "sourceHash": "31a3a3425e6d7dfd2868daa6bd829a94deefdd68c7a7188c02e2cd8ff8b1971e"
       },
       "bonusesKo": []
@@ -7357,21 +7357,21 @@
       "conflicts": [],
       "firstSeen": "2026-12-01T09:47:16.081143+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
-      "descriptionKo": null,
+      "descriptionKo": "2026년 12월 19일, 클론 스페셜 레이드 데이에 갑옷을 두른 뮤츠와 클론 포켓몬이 돌아옵니다! 이 종일 이벤트에서는 현지 시간 오후 2시부터 오후 5시까지 레이드에서 클론 포켓몬과 갑옷을 두른 뮤츠가 등장합니다.",
       "descriptionTranslation": {
-        "state": "pending",
+        "state": "automatic",
         "sourceHash": "3e056b174f912f71c3b575f63c86ee306ba385c5f5337dc9aea02c7077023b5f"
       },
       "bonusesKo": [
         "레이드 배틀에서 별의 가루 2배 획득",
-        null,
+        "습격 전투에서 50% 더 많은 XP 획득",
         "레이드배틀에서 이상한사탕XL을 얻을 확률 증가",
         "체육관 포토디스크에서 레이드패스 최대 14개 수령",
-        null,
-        null
+        "현지 시간 기준 오전 12시부터 오후 11시 59분까지 체육관 포토 디스크를 돌려 최대 6개의 무료 레이드 패스를 받으세요.",
+        "원격 레이드 한도가 2026년 12월 18일 금요일 오전 2시부터 12월 20일 일요일 오전 1시 59분(태평양 표준시 기준)까지 20회로 상향 조정됩니다."
       ]
     },
     {
@@ -7455,12 +7455,12 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
-      "descriptionKo": null,
+      "descriptionKo": "다이맥스 알로라 뚜벅쵸는 2026년 12월 21일부터 2026년 12월 27일까지 맥스 배틀에 등장할 수 있습니다.\n이 다이맥스 포켓몬은 데이드림 데스티네이션 전역의 맥스 배틀에 등장할 수 있습니다. 맥스 배틀은 월요일 오전 6시부터 오후 9시(현지 시간)까지 이용할 수 있습니다.\n- 파워 스팟이 더 자주 새로 고쳐집니다.\n- 주중 다른 요일과 비교해 월요일에는 추가 파워 스팟이 활성화됩니다.\n- 맥스 배틀은 다양한 다이맥스 포켓몬이 등장하도록 교체됩니다.\n2026년 12월 21일, 추천 다이맥스 포켓몬은 알로라 모습의 모래두지입니다.\n- 알로라 꼬렛",
       "descriptionTranslation": {
-        "state": "pending",
+        "state": "automatic",
         "sourceHash": "3fd6ad5e2032f3036fad72bb713443686522368f67b36a46f40ff758886f03a1"
       },
       "bonusesKo": []
@@ -7598,19 +7598,19 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
-      "descriptionKo": null,
+      "descriptionKo": "연말연시 의상을 입은 탱글탱글, 탱그리드, 팔데아 우파, 클로다이어와 함께 겨울 휴가를 즐겨보세요! 빛나는 뽀뽀풀이 처음 등장하고, 메가 얼음귀신은 슈퍼 최대 레벨에 도달할 수 있으며, 이벤트 GO 패스는 보상과 마일스톤 보너스를 제공합니다.\n이벤트는 2026년 12월 22일 오전 10시부터 2026년 12월 28일 오후 8시(현지 시각)까지 진행됩니다.",
       "descriptionTranslation": {
-        "state": "pending",
+        "state": "automatic",
         "sourceHash": "81d45c6ab207a6704b3af52e40e06144e0bbec83e9b0e1fc10280f2073e4b368"
       },
       "bonusesKo": [
-        null,
-        null,
-        null,
-        null
+        "습격 전투에서 1.5배 XP 획득",
+        "이벤트 기간 동안 인큐베이터에 알을 넣으면 알 부화 거리가 1/2로 줄어듭니다.",
+        "GO 패스 디럭스: 선물 개봉 시 별의 모래 2배 획득",
+        "GO 패스 디럭스: 체육관 포토 디스크를 돌려 하루에 레이드 패스 1개를 추가로 무료로 받기"
       ]
     },
     {
@@ -7650,8 +7650,8 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": null,
       "descriptionTranslation": {
@@ -7704,12 +7704,12 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
-      "descriptionKo": null,
+      "descriptionKo": "루기아는 2026년 12월 23일부터 2026년 12월 29일까지 5성 레이드 배틀에 등장합니다.\n레이드 보스는 현지 시간 오전 6시에 변경됩니다.\n또한 12월 23일 오후 6시부터 오후 7시(현지 시간)까지 루기아 레이드 아워가 진행됩니다.",
       "descriptionTranslation": {
-        "state": "pending",
+        "state": "automatic",
         "sourceHash": "3870cc7558c5aefb48b890d2207dc9f59480f289aff4cf85adfc014227f125f0"
       },
       "bonusesKo": []
@@ -7758,8 +7758,8 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": null,
       "descriptionTranslation": {
@@ -7805,8 +7805,8 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": null,
       "descriptionTranslation": {
@@ -7859,8 +7859,8 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": null,
       "descriptionTranslation": {
@@ -7907,7 +7907,7 @@
       "firstSeen": "2026-11-10T15:54:04.487408+00:00",
       "updatedAt": "2026-11-10T15:54:04.487408+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "해치 데이 이벤트는 2026년 12월 26일 오전 11시부터 오후 5시까지 진행됩니다. 자세한 내용은 추후 안내해 드리겠습니다.",
       "descriptionTranslation": {
@@ -7953,8 +7953,8 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": null,
       "descriptionTranslation": {
@@ -8000,12 +8000,12 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
-      "descriptionKo": null,
+      "descriptionKo": "2027년 새해 이벤트는 2027년 12월 29일부터 1월 4일까지 진행됩니다. 자세한 내용은 추후에 안내해 드리겠습니다.",
       "descriptionTranslation": {
-        "state": "pending",
+        "state": "automatic",
         "sourceHash": "4efcb7a6bdd41a49b5e652e8d16a8a9c570d1c66b6efca12c33bdf7fdf17530e"
       },
       "bonusesKo": []
@@ -8047,8 +8047,8 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": null,
       "descriptionTranslation": {
@@ -8107,8 +8107,8 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": null,
       "descriptionTranslation": {
@@ -8173,8 +8173,8 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": null,
       "descriptionTranslation": {
@@ -8220,8 +8220,8 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": null,
       "descriptionTranslation": {
@@ -8280,8 +8280,8 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": null,
       "descriptionTranslation": {
@@ -8328,7 +8328,7 @@
       "firstSeen": "2026-11-10T15:54:04.487408+00:00",
       "updatedAt": "2026-11-10T15:54:04.487408+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "1월 커뮤니티 데이 클래식 이벤트는 2027년 1월 2일 오후 2시부터 오후 5시까지 진행됩니다. 자세한 내용은 추후에 안내해 드리겠습니다.",
       "descriptionTranslation": {
@@ -8374,8 +8374,8 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": null,
       "descriptionTranslation": {
@@ -8422,7 +8422,7 @@
       "firstSeen": "2026-11-10T15:54:04.487408+00:00",
       "updatedAt": "2026-11-10T15:54:04.487408+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "슈퍼 메가 레이드 데이 이벤트는 2027년 1월 9일 오후 2시부터 오후 5시까지 진행됩니다. 자세한 내용은 추후에 안내해 드리겠습니다.",
       "descriptionTranslation": {
@@ -8468,12 +8468,12 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
-      "descriptionKo": null,
+      "descriptionKo": "나만의 경로 선택 이벤트가 없는 주간에는 시간제 리서치를 통해 나만의 방식으로 Pokémon GO를 탐험할 수 있습니다!\n'나만의 경로 선택' 시간 제한 리서치 주간에는 탐험, 포획, 배틀 중 하나의 경로를 선택할 수 있습니다. 선택하신 경로에 따라 한 주 동안 진행되는 시간 제한 리서치 과제와 보너스가 달라집니다.\n다른 트레이너와는 다른 연구 기회를 가질 수 있습니다.",
       "descriptionTranslation": {
-        "state": "pending",
+        "state": "automatic",
         "sourceHash": "eea9e17df02411a41df6968d50955ab57fc3792bf6f56546c9104ff553cfb089"
       },
       "bonusesKo": []
@@ -8515,8 +8515,8 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": null,
       "descriptionTranslation": {
@@ -8563,7 +8563,7 @@
       "firstSeen": "2026-11-10T15:54:04.487408+00:00",
       "updatedAt": "2026-11-10T15:54:04.487408+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "1월 커뮤니티 데이 행사는 2027년 1월 16일 오후 2시부터 5시까지 진행됩니다. 자세한 내용은 추후 안내해 드리겠습니다.",
       "descriptionTranslation": {
@@ -8609,8 +8609,8 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": null,
       "descriptionTranslation": {
@@ -8657,7 +8657,7 @@
       "firstSeen": "2026-11-10T15:54:04.487408+00:00",
       "updatedAt": "2026-11-10T15:54:04.487408+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "맥스 배틀 데이 이벤트는 2027년 1월 23일 오후 2시부터 오후 5시까지 진행됩니다. 자세한 내용은 추후에 안내해 드리겠습니다.",
       "descriptionTranslation": {
@@ -8703,12 +8703,12 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
-      "descriptionKo": null,
+      "descriptionKo": "나만의 경로 선택 이벤트가 없는 주간에는 시간제 리서치를 통해 나만의 방식으로 Pokémon GO를 탐험할 수 있습니다!\n'나만의 경로 선택' 시간 제한 리서치 주간에는 탐험, 포획, 배틀 중 하나의 경로를 선택할 수 있습니다. 선택하신 경로에 따라 한 주 동안 진행되는 시간 제한 리서치 과제와 보너스가 달라집니다.\n다른 트레이너와는 다른 연구 기회를 가질 수 있습니다.",
       "descriptionTranslation": {
-        "state": "pending",
+        "state": "automatic",
         "sourceHash": "eea9e17df02411a41df6968d50955ab57fc3792bf6f56546c9104ff553cfb089"
       },
       "bonusesKo": []
@@ -8750,8 +8750,8 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": null,
       "descriptionTranslation": {
@@ -8798,7 +8798,7 @@
       "firstSeen": "2026-11-10T15:54:04.487408+00:00",
       "updatedAt": "2026-11-10T15:54:04.487408+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "슈퍼 메가 레이드 데이 이벤트는 2027년 1월 30일 오후 2시부터 오후 5시까지 진행됩니다. 자세한 내용은 추후에 안내해 드리겠습니다.",
       "descriptionTranslation": {
@@ -8844,8 +8844,8 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": null,
       "descriptionTranslation": {
@@ -8892,7 +8892,7 @@
       "firstSeen": "2026-11-10T15:54:04.487408+00:00",
       "updatedAt": "2026-11-10T15:54:04.487408+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "2월 커뮤니티 데이 행사는 2027년 2월 6일 오후 2시부터 오후 5시까지 진행됩니다. 자세한 내용은 추후에 안내해 드리겠습니다.",
       "descriptionTranslation": {
@@ -8938,8 +8938,8 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": null,
       "descriptionTranslation": {
@@ -8986,7 +8986,7 @@
       "firstSeen": "2026-11-10T15:54:04.487408+00:00",
       "updatedAt": "2026-11-10T15:54:04.487408+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "레이드 데이 이벤트는 2027년 2월 13일 오후 2시부터 오후 5시까지 진행됩니다. 자세한 내용은 추후 안내해 드리겠습니다.",
       "descriptionTranslation": {
@@ -9032,12 +9032,12 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
-      "descriptionKo": null,
+      "descriptionKo": "나만의 경로 선택 이벤트가 없는 주간에는 시간제 리서치를 통해 나만의 방식으로 Pokémon GO를 탐험할 수 있습니다!\n'나만의 경로 선택' 시간 제한 리서치 주간에는 탐험, 포획, 배틀 중 하나의 경로를 선택할 수 있습니다. 선택하신 경로에 따라 한 주 동안 진행되는 시간 제한 리서치 과제와 보너스가 달라집니다.\n다른 트레이너와는 다른 연구 기회를 가질 수 있습니다.",
       "descriptionTranslation": {
-        "state": "pending",
+        "state": "automatic",
         "sourceHash": "eea9e17df02411a41df6968d50955ab57fc3792bf6f56546c9104ff553cfb089"
       },
       "bonusesKo": []
@@ -9079,8 +9079,8 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": null,
       "descriptionTranslation": {
@@ -9589,8 +9589,8 @@
       "conflicts": [],
       "firstSeen": "2026-10-24T06:29:59.796140+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": null,
       "descriptionTranslation": {
@@ -9814,8 +9814,8 @@
       "conflicts": [],
       "firstSeen": "2026-12-03T20:56:17.604580+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "new",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": null,
       "descriptionTranslation": {
@@ -10327,8 +10327,8 @@
       "conflicts": [],
       "firstSeen": "2026-10-24T06:29:59.796140+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": null,
       "descriptionTranslation": {
@@ -10552,8 +10552,8 @@
       "conflicts": [],
       "firstSeen": "2026-12-03T20:56:17.604580+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "new",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": null,
       "descriptionTranslation": {
@@ -10602,8 +10602,8 @@
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": null,
       "descriptionTranslation": {
@@ -11065,8 +11065,8 @@
       "conflicts": [],
       "firstSeen": "2026-10-24T06:29:59.796140+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "modified",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "change": "unchanged",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": null,
       "descriptionTranslation": {
@@ -11172,7 +11172,7 @@
       "firstSeen": "2026-10-24T06:29:59.796140+00:00",
       "updatedAt": "2026-10-24T06:29:59.796140+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "물병자리 에타 유성우가 내리는 밤, 별빛 아래를 탐험하며 포켓몬 GO에서 메테노를 만나 보세요!\n이벤트는 현지 시간 2027년 5월 3일 오후 5시부터 5월 8일 오후 11시 59분까지 진행됩니다.",
       "descriptionTranslation": {
@@ -11274,7 +11274,7 @@
       "firstSeen": "2026-10-24T06:29:59.796140+00:00",
       "updatedAt": "2026-10-24T06:29:59.796140+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "남쪽 물병자리 델타 유성우가 내리는 밤, 별빛 아래를 탐험하며 포켓몬 GO에서 메테노를 만나 보세요!\n이벤트는 현지 시간 2027년 7월 28일 오후 5시부터 8월 2일 오후 11시 59분까지 진행됩니다.",
       "descriptionTranslation": {
@@ -11376,7 +11376,7 @@
       "firstSeen": "2026-10-24T06:29:59.796140+00:00",
       "updatedAt": "2026-10-24T06:29:59.796140+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-03T20:56:17.604580+00:00",
+      "lastSeen": "2026-12-04T01:06:26.723189+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "페르세우스자리 유성우가 내리는 밤, 별빛 아래를 탐험하며 포켓몬 GO에서 메테노를 만나 보세요!\n이벤트는 현지 시간 2027년 8월 10일 오후 5시부터 8월 15일 오후 11시 59분까지 진행됩니다.",
       "descriptionTranslation": {
