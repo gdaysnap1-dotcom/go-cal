@@ -644,8 +644,28 @@
       "text": "포켓몬 스포트라이트 아워는 현지 시간 오후 6시에 1시간 동안 다른 포켓몬과 특별 보너스를 선보입니다.\n12월 3일: 특집 포켓몬은 꼬미어이며 특별 보너스는 전송 사탕 2배입니다.",
       "provider": "MyMemory",
       "sourceHash": "e9d25769613192ebe17c965d3daa9b12f3794ea5b8d7d14a84761bd9846c1540"
+    },
+    "e879c5a630aab33532c36a913c1724832b2aed36656052e9abc56697f7542906": {
+      "text": "Pokémon GO의 새해 이벤트를 통해 2027년의 시작을 축하하세요! 분기형 시간제 리서치 경로를 선택하고, 별 1개 레이드에서 코스튬을 입은 포켓몬과 배틀하고, 2km 알에서 아기 포켓몬을 부화시키고, 더 높은 보장된 행운의 교환 한도를 누리세요.\n이벤트는 2026년 12월 29일 오전 10시부터 2027년 1월 4일 오후 8시(현지 시각)까지 진행됩니다.",
+      "provider": "MyMemory",
+      "sourceHash": "e879c5a630aab33532c36a913c1724832b2aed36656052e9abc56697f7542906"
+    },
+    "7d401467d879d73b24590cf572fd7326d469073c685ab0ceb5812d0607b25fa5": {
+      "text": "빛나는 캐이시를 만날 확률 증가",
+      "provider": "MyMemory",
+      "sourceHash": "7d401467d879d73b24590cf572fd7326d469073c685ab0ceb5812d0607b25fa5"
+    },
+    "639f1458f552eaa42d4e97b27625a4106facb7beceee20543f883b9c321b090e": {
+      "text": "색이다른 에이팜",
+      "provider": "MyMemory",
+      "sourceHash": "639f1458f552eaa42d4e97b27625a4106facb7beceee20543f883b9c321b090e"
+    },
+    "58ecac8ffad012f6c7f7924938ba786b8c9dd68615db05a5155429cfdc9127e0": {
+      "text": "필드 리서치와 시간제한 리서치에서 얻을 수 있는 빛나는 꼬咪咪",
+      "provider": "MyMemory",
+      "sourceHash": "58ecac8ffad012f6c7f7924938ba786b8c9dd68615db05a5155429cfdc9127e0"
     }
   },
-  "usageDay": "2026-12-07",
-  "usedCharacters": 4076
+  "usageDay": "2026-12-08",
+  "usedCharacters": 423
 }
