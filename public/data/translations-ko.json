@@ -669,8 +669,133 @@
       "text": "현지 시간 오후 6시부터 7시까지 라티아스, 라티오스, 히드런, 코바르온, 테라키온, 비리디온, 레지엘레키, 레지드라고가 등장하는 레이드 아워가 예정되어 있습니다. 이 시간 동안 별 5개 레이드의 수가 증가합니다.",
       "provider": "MyMemory",
       "sourceHash": "b34ecc1e03073216b62af04521a9fd2536e08c83f8732632553c32fac78ba9a9"
+    },
+    "6c110b66bee0a0885d90f6ba9e893d9d862d8ac4f395d667104b255a5b774b84": {
+      "text": "원하는 경로 선택 이벤트가 없는 주간에는 시간 제한 리서치를 통해 원하는 방식으로 Pokémon GO를 탐험할 수 있습니다!\n'나만의 경로 선택' 시간 제한 리서치 주간에는 탐험, 포획, 배틀 중 하나의 경로를 선택할 수 있습니다. 선택하신 경로에 따라 한 주 동안의 시간 제한 리서치 과제와 보너스가 달라집니다.",
+      "provider": "MyMemory",
+      "sourceHash": "6c110b66bee0a0885d90f6ba9e893d9d862d8ac4f395d667104b255a5b774b84"
+    },
+    "a2b2d5402d95411ac445cc256ef9925b2cff4928f28dbbb6546b4547f4553cd9": {
+      "text": "배틀(팀 GO 로켓) — 팀 GO 로켓 졸개로부터 얻는 추가 신비한 부품",
+      "provider": "MyMemory",
+      "sourceHash": "a2b2d5402d95411ac445cc256ef9925b2cff4928f28dbbb6546b4547f4553cd9"
+    },
+    "1d16416695ac7f968b81bcdfceba952ad999a851ddba75a0ed634bd11cf02a78": {
+      "text": "포획(사탕) — '좋은 던지기' 이상으로 포켓몬을 포획하면 추가 사탕을 얻을 수 있습니다.",
+      "provider": "MyMemory",
+      "sourceHash": "1d16416695ac7f968b81bcdfceba952ad999a851ddba75a0ed634bd11cf02a78"
+    },
+    "cb57e32d22e21af3cdf063c64353ef3578cc195bde3cf631249d928d700af895": {
+      "text": "탐험(부화) — 1/2 알 부화 거리",
+      "provider": "MyMemory",
+      "sourceHash": "cb57e32d22e21af3cdf063c64353ef3578cc195bde3cf631249d928d700af895"
+    },
+    "05e001fb68a4d2fde46a13f241ae894ab7779a14215f09505c42325ad16290f6": {
+      "text": "나무도마뱀 포켓몬인 나무지기가 1월 커뮤니티 데이 클래식에 등장합니다!\n이 이벤트는 현지 시각으로 2027년 1월 2일 토요일 오후 2시부터 오후 5시까지 진행됩니다.",
+      "provider": "MyMemory",
+      "sourceHash": "05e001fb68a4d2fde46a13f241ae894ab7779a14215f09505c42325ad16290f6"
+    },
+    "0c483ac9e9b403b880de446cfbb9e0d9f7f6b40e4ddbfec696e2441cee433431": {
+      "text": "1시간 루어**",
+      "provider": "MyMemory",
+      "sourceHash": "0c483ac9e9b403b880de446cfbb9e0d9f7f6b40e4ddbfec696e2441cee433431"
+    },
+    "cf50f4cae3625cb567d9f36ffd6d98476fbbf076eda3e2deb6d62d5e5878e56f": {
+      "text": "3시간 향*",
+      "provider": "MyMemory",
+      "sourceHash": "cf50f4cae3625cb567d9f36ffd6d98476fbbf076eda3e2deb6d62d5e5878e56f"
+    },
+    "feb22dcba522a1438f3d9ef0ef632046f8217426471105e96647655e95581468": {
+      "text": "포획 XP 3배",
+      "provider": "MyMemory",
+      "sourceHash": "feb22dcba522a1438f3d9ef0ef632046f8217426471105e96647655e95581468"
+    },
+    "4f0149059f4ffd1c68acd73068214fe46feec037d62890b17045088ee109b54e": {
+      "text": "다이맥스 바닐푸딩은 2027년 1월 4일부터 2027년 1월 10일까지 맥스 배틀에 등장할 수 있습니다.\n몽상 속 여행지 이벤트 기간 동안, 최대 배틀은 현지 시간으로 월요일 오전 6시부터 오후 9시까지 이용할 수 있습니다.\n- 파워 스팟이 더 자주 새로 고침됩니다.\n- 주중 다른 요일과 비교해 월요일에는 추가 파워 스팟이 활성화됩니다.\n- 맥스 배틀은 다양한 다이맥스 포켓몬을 선보이기 위해 교체됩니다.\n- 돌헨진",
+      "provider": "MyMemory",
+      "sourceHash": "4f0149059f4ffd1c68acd73068214fe46feec037d62890b17045088ee109b54e"
+    },
+    "43850283b7a69a47cbf6c7194af81710f3d3be140f34a32f5e052ab81cb7d54b": {
+      "text": "윈터 마라톤: 워밍업은 2027년 1월 5~11일에 개최될 예정입니다. 시간은 잠정적입니다. 이벤트 세부 사항을 계속 확인해 주세요.",
+      "provider": "MyMemory",
+      "sourceHash": "43850283b7a69a47cbf6c7194af81710f3d3be140f34a32f5e052ab81cb7d54b"
+    },
+    "ed7c7b5b1a727a76576bc12280d19d49a2d6b590183b74b58d48daac10f1037a": {
+      "text": "메가 라티오스가 2027년 1월 6일부터 2027년 1월 12일까지 메가 레이드에 등장합니다.\n레이드 보스는 현지 시간 오전 6시에 변경됩니다.\n메가 라티오스 레이드 아워는 1월 6일 오후 6시부터 오후 7시(현지 시간)까지 진행됩니다.",
+      "provider": "MyMemory",
+      "sourceHash": "ed7c7b5b1a727a76576bc12280d19d49a2d6b590183b74b58d48daac10f1037a"
+    },
+    "ad37c962c982f0a471b940ef5dcb1f46bf3ae2e03b9709e5ee0865f46b4c69f9": {
+      "text": "그림자 펄기아가 2027년 1월 6일부터 2027년 2월 2일까지 5성 그림자 레이드에 등장합니다.",
+      "provider": "MyMemory",
+      "sourceHash": "ad37c962c982f0a471b940ef5dcb1f46bf3ae2e03b9709e5ee0865f46b4c69f9"
+    },
+    "63df86e08d4954be96a321db3a393e20f91167429d456f6f05a6db66764c73cf": {
+      "text": "메가 라티오스가 등장하는 레이드 아워가 현지 시간 오후 6시부터 오후 7시까지 예정되어 있습니다. 이 시간 동안 해당 포켓몬이 메가 레이드에 더 자주 등장합니다.",
+      "provider": "MyMemory",
+      "sourceHash": "63df86e08d4954be96a321db3a393e20f91167429d456f6f05a6db66764c73cf"
+    },
+    "eb1c1330aa94cb102b15cb349423daa31649fe2fd24404b3b3928ba5def9e0d5": {
+      "text": "1월 7일 현지 시간 오후 6시부터 오후 7시까지 야생에서 주뱃이 더 자주 나타납니다. 특별 보너스는 전송 사탕 2배입니다.",
+      "provider": "MyMemory",
+      "sourceHash": "eb1c1330aa94cb102b15cb349423daa31649fe2fd24404b3b3928ba5def9e0d5"
+    },
+    "1495b2603a8ff76bc06e34fbe767844712612ccb48bb98bc4e8b53ca2646c45c": {
+      "text": "다이맥스 멍청이는 2027년 1월 11일부터 2027년 1월 17일까지 맥스 배틀에 등장할 수 있습니다.\n몽상 속 여행지 이벤트 기간 동안, 최대 배틀은 현지 시간으로 월요일 오전 6시부터 오후 9시까지 이용할 수 있습니다.\n- 파워 스팟이 더 자주 새로 고침됩니다.\n- 주중 다른 요일과 비교해 월요일에는 추가 파워 스팟이 활성화됩니다.\n- 맥스 배틀은 다양한 다이맥스 포켓몬이 등장하도록 교체됩니다.\n- 느긋한 사람",
+      "provider": "MyMemory",
+      "sourceHash": "1495b2603a8ff76bc06e34fbe767844712612ccb48bb98bc4e8b53ca2646c45c"
+    },
+    "4cccbdc9a51d0d849ede3f5b373bfef99dcece06c856c92a78d2b9ffed650cb3": {
+      "text": "메가 라티아스가 2027년 1월 13일부터 2027년 1월 19일까지 메가 레이드에 등장합니다.\n레이드 보스는 현지 시간으로 오전 6시에 변경됩니다.\n메가 라티아스 레이드 아워는 1월 13일 오후 6시부터 오후 7시(현지 시간)까지 진행됩니다.",
+      "provider": "MyMemory",
+      "sourceHash": "4cccbdc9a51d0d849ede3f5b373bfef99dcece06c856c92a78d2b9ffed650cb3"
+    },
+    "5714dbdb6e948c78a64718255213f0f1f6401cadb4e84b91a220a914b5054ac6": {
+      "text": "메가 라티아스가 등장하는 레이드 아워가 현지 시간 오후 6시부터 오후 7시까지 예정되어 있습니다. 이 시간 동안 해당 포켓몬이 메가 레이드에 더 자주 등장합니다.",
+      "provider": "MyMemory",
+      "sourceHash": "5714dbdb6e948c78a64718255213f0f1f6401cadb4e84b91a220a914b5054ac6"
+    },
+    "31dcca33910c883cafa92084e86492c2a5afc4a02ab13bea4b807c3dbe4d4780": {
+      "text": "1월 14일 현지 시간 오후 6시부터 오후 7시까지 버섯모가 야생에서 더 자주 나타날 것입니다. 특별 보너스는 포획 시 별의 모래 2배입니다.",
+      "provider": "MyMemory",
+      "sourceHash": "31dcca33910c883cafa92084e86492c2a5afc4a02ab13bea4b807c3dbe4d4780"
+    },
+    "0d676c54e98f8de61504492fbecf4623ea48cd86b583b90596435d012bef02b6": {
+      "text": "다이맥스 꼬지모가 2027년 1월 18일부터 2027년 1월 24일까지 맥스 배틀에 등장할 수 있습니다.\n몽상 속 여행지 이벤트 기간 동안, 최대 배틀은 현지 시간으로 월요일 오전 6시부터 오후 9시까지 이용할 수 있습니다.\n- 파워 스팟이 더 자주 새로 고침됩니다.\n- 주중 다른 요일과 비교해 월요일에는 추가 파워 스팟이 활성화됩니다.\n- 맥스 배틀은 다양한 다이맥스 포켓몬을 선보이기 위해 교체됩니다.\n- 시드래곤",
+      "provider": "MyMemory",
+      "sourceHash": "0d676c54e98f8de61504492fbecf4623ea48cd86b583b90596435d012bef02b6"
+    },
+    "d10927094376c087f338ae11f49288530ae3e20396fe2585bc2413726fa11b1a": {
+      "text": "낚시하러 떠나기는 2027년 1월 19일부터 25일까지 진행될 예정입니다. 시간은 잠정적입니다. 이벤트 세부 사항을 계속 확인해 주세요.",
+      "provider": "MyMemory",
+      "sourceHash": "d10927094376c087f338ae11f49288530ae3e20396fe2585bc2413726fa11b1a"
+    },
+    "a2abaacd42956b6aaeb3e5e785d387de3e067737e29c5fa76f722fd469892f01": {
+      "text": "메가 입치트가 2027년 1월 20일부터 2027년 1월 26일까지 메가 레이드에 등장합니다.\n레이드 보스는 현지 시간 오전 6시에 변경됩니다.",
+      "provider": "MyMemory",
+      "sourceHash": "a2abaacd42956b6aaeb3e5e785d387de3e067737e29c5fa76f722fd469892f01"
+    },
+    "b406a6470c30f81323c9a96d5d6870190d5ef6d1c6147431ed43594cb31961e0": {
+      "text": "라이코우, 엔테이, 스이쿤이 2027년 1월 20일부터 2027년 1월 26일까지 5성 레이드 배틀에 등장합니다.\n레이드 보스는 현지 시간 오전 6시에 변경됩니다.\n라이코우, 엔테이, 스이쿤 레이드 아워는 현지 시간으로 1월 20일 오후 6시부터 오후 7시까지 진행됩니다.",
+      "provider": "MyMemory",
+      "sourceHash": "b406a6470c30f81323c9a96d5d6870190d5ef6d1c6147431ed43594cb31961e0"
+    },
+    "1dc402480e7084bf660e4e4f043e2bab37a1dea7ce4b44d6b522bd50951ecb2b": {
+      "text": "라이코우, 엔테이, 스이쿤이 등장하는 레이드 아워가 현지 시간 오후 6시부터 7시까지 예정되어 있습니다. 이 시간 동안 해당 포켓몬이 5성 레이드에 더 자주 등장합니다.",
+      "provider": "MyMemory",
+      "sourceHash": "1dc402480e7084bf660e4e4f043e2bab37a1dea7ce4b44d6b522bd50951ecb2b"
+    },
+    "1c8e6b4c3370d4f1b3cbbf5d9cefceba0b539e45a7ff1fe6ac1d8143cf93c57a": {
+      "text": "1월 21일 오후 6시부터 오후 7시(현지 시간)까지 골드, 초라기, 핑공이가 야생에서 더 자주 나타날 것입니다. 특별 보너스는 진화 XP 2배입니다.",
+      "provider": "MyMemory",
+      "sourceHash": "1c8e6b4c3370d4f1b3cbbf5d9cefceba0b539e45a7ff1fe6ac1d8143cf93c57a"
+    },
+    "d2325c2de552db760649df2a9663f1a4bbee4e89cf1146b2df2e300d821d8da1": {
+      "text": "다이맥스 동굴짱이는 2027년 1월 25일부터 2027년 1월 31일까지 맥스 배틀에 등장할 수 있습니다.\n몽상 속 여행지 이벤트 기간 동안, 최대 배틀은 현지 시간으로 월요일 오전 6시부터 오후 9시까지 이용할 수 있습니다.\n- 파워 스팟이 더 자주 새로 고침됩니다.\n- 주중 다른 요일과 비교해 월요일에는 추가 파워 스팟이 활성화됩니다.\n- 맥스 배틀은 다양한 다이맥스 포켓몬이 등장하도록 교체됩니다.\n- 동굴짱이",
+      "provider": "MyMemory",
+      "sourceHash": "d2325c2de552db760649df2a9663f1a4bbee4e89cf1146b2df2e300d821d8da1"
     }
   },
-  "usageDay": "2026-12-14",
-  "usedCharacters": 0
+  "usageDay": "2026-12-15",
+  "usedCharacters": 4465
 }

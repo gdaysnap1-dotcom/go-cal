@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "lastSuccess": "2026-12-14T14:06:27.895376+00:00",
-  "lastAttempt": "2026-12-14T14:06:27.895376+00:00",
+  "lastSuccess": "2026-12-15T15:19:18.258080+00:00",
+  "lastAttempt": "2026-12-15T15:19:18.258080+00:00",
   "state": "ok",
   "sources": {
     "primary": {
       "ok": true,
-      "count": 60,
+      "count": 81,
       "url": "https://raw.githubusercontent.com/zhenga8533/leak-duck/data/events.json",
-      "checkedAt": "2026-12-14T14:06:27.895376+00:00"
+      "checkedAt": "2026-12-15T15:19:18.258080+00:00"
     },
     "secondary": {
       "ok": true,
-      "count": 60,
+      "count": 80,
       "url": "https://raw.githubusercontent.com/bigfoott/ScrapedDuck/data/events.json",
-      "checkedAt": "2026-12-14T14:06:27.895376+00:00"
+      "checkedAt": "2026-12-15T15:19:18.258080+00:00"
     }
   },
-  "translationPending": 0,
+  "translationPending": 4,
   "events": [
     {
       "id": "5de780338333810a",
@@ -57,7 +57,7 @@
       "firstSeen": "2026-10-24T06:29:59.796140+00:00",
       "updatedAt": "2026-10-24T06:29:59.796140+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "adidas × 포켓몬 컬렉션을 기념하는 시간제한 리서치가 전 세계의 참여 adidas 매장 및 판매점에서 제공됩니다.\n리서치 제공 기간은 현지 시간 2026년 9월 25일 오전 10시부터 2027년 1월 15일 오후 8시까지입니다.",
       "descriptionTranslation": {
@@ -4339,7 +4339,7 @@
       "firstSeen": "2026-11-17T03:32:49.593609+00:00",
       "updatedAt": "2026-11-17T07:55:24.319838+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "Pokémon GO와 듀오링고가 협력합니다! 7일 동안 매일 Duolingo 레슨을 1회 이상 수강하고 Pokémon GO의 시간 제한 리서치에 사용할 수 있는 오퍼 코드를 받으세요. 리서치를 완료하여 XP, 별의 모래를 획득하고 특별한 배경을 가진 피카츄, 나옹, 썬더바, 루카리오를 만나보세요.\n기간 한정 Duolingo 퀘스트인 듀오의 포켓몬 파티는 2026년 11월 17일 화요일 오전 10시(일본 표준시, 11월 16일 월요일 오후 5시 태평양 표준시)에 시작됩니다.",
       "descriptionTranslation": {
@@ -5025,7 +5025,7 @@
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "GO 패스: 12월에서 시간제 부화기를 사용하여 큐레무를 만나고 알을 부화시키세요!\n12월 GO 패스와 GO 패스 디럭스는 2026년 12월 1일 오전 10시부터 2027년 1월 5일 오전 10시(현지 시간)까지 이용하실 수 있습니다.",
       "descriptionTranslation": {
@@ -5330,7 +5330,7 @@
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "Pokémon GO: 꿈꾸는 여행지에 오신 것을 환영합니다!\nPokémon GO에서 시즌은 특정 테마를 따르는 새로운 이벤트, 포켓몬 데뷔, 깜짝 선물이 있는 기간입니다. 시즌이 바뀔 때마다 여러분의 지역에 다른 포켓몬이 나타나고 알에서 부화하는 것을 볼 수 있습니다. 각 게임 내 시즌 동안 탐험하여 가능한 한 많은 다양한 포켓몬을 수집하고 훈련하세요! 또한 그렇게 하면서 특별한 보너스를 누릴 수 있습니다.",
       "descriptionTranslation": {
@@ -5609,7 +5609,7 @@
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "그림자 디아루가가 2026년 12월 2일부터 2027년 1월 5일까지 별 5개 그림자 레이드에 등장합니다.",
       "descriptionTranslation": {
@@ -6207,7 +6207,7 @@
       "firstSeen": "2026-11-26T03:25:43.560208+00:00",
       "updatedAt": "2026-12-08T07:01:19.983915+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "ended",
       "descriptionKo": "Pokémon GO에서 포켓몬 챔피언 축하 이벤트를 통해 포켓몬 챔피언을 축하하세요! 이벤트 테마의 야생 포켓몬과의 조우, 특별한 배경을 가진 포켓몬이 등장하는 레이드, 이벤트 GO 패스, 포켓몬 홈에서 포켓몬 챔피언을 방문하기 위해 포켓몬을 보내는 것에 대한 선물을 찾아보세요.",
       "descriptionTranslation": {
@@ -6304,7 +6304,7 @@
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "그레이트 리그: 메가 에디션과 마운틴 컵: 그레이트 리그 에디션은 2026년 12월 8일 오후 1시부터 2026년 12월 15일 오후 1시(태평양 표준시 기준)까지 진행됩니다.\n- 참가하려면 포켓몬의 CP가 1,500 이하이어야 합니다.\n- 메가진화한 포켓몬은 허용됩니다.\n- 참가하려면 포켓몬의 CP가 1,500 이하이어야 합니다.\n- 바위, 땅, 얼음, 강철 타입의 포켓몬만 참가할 수 있습니다.",
       "descriptionTranslation": {
@@ -6358,8 +6358,8 @@
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
-      "lifecycle": "scheduled",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
+      "lifecycle": "ended",
       "descriptionKo": "메가 팬텀은 현지 시간 기준 2026년 12월 9일 오전 6시부터 2026년 12월 15일 오후 10시까지 메가 레이드에 등장합니다.\n레이드 보스는 현지 시간 오전 6시에 변경됩니다.",
       "descriptionTranslation": {
         "state": "automatic",
@@ -6454,8 +6454,8 @@
       "firstSeen": "2026-11-26T03:25:43.560208+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
-      "lifecycle": "scheduled",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
+      "lifecycle": "ended",
       "descriptionKo": "포켓몬 챔피언 축하 이벤트의 일환으로, 라티아스, 라티오스, 히드런, 코바르온, 테라키온, 비리디온, 레지엘키, 레지드라곤이 2026년 12월 9일부터 2026년 12월 15일까지 별 5개 레이드 배틀에 등장할 예정입니다. 이 포켓몬들은 시즌별 로테이션의 일부이며, 아직 일일 일정은 발표되지 않았습니다.\n특별 배경은 포켓몬 챔피언 축하 이벤트 기간(현지 시간 12월 14일 오후 8시 종료)에만 이용할 수 있습니다.\n레이드 보스는 현지 시간으로 오전 6시에 변경됩니다.\n또한 12월 9일 현지 시간 오후 6시부터 오후 7시까지 레이드 아워가 진행됩니다.",
       "descriptionTranslation": {
         "state": "automatic",
@@ -6499,7 +6499,7 @@
       "updatedAt": "2026-11-25T04:00:36.484731+00:00",
       "change": "unchanged",
       "lastSeen": "2026-11-25T08:34:59.711176+00:00",
-      "lifecycle": "unconfirmed",
+      "lifecycle": "ended",
       "descriptionKo": "",
       "descriptionTranslation": {
         "state": "unavailable",
@@ -6667,7 +6667,7 @@
       "firstSeen": "2026-10-24T06:29:59.796140+00:00",
       "updatedAt": "2026-12-12T10:54:43.759369+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "쌍둥이자리 유성우가 내리는 밤, 별빛 아래를 탐험하며 포켓몬 GO에서 메테노를 만나 보세요!\n이벤트는 현지 시간 2026년 12월 11일 오후 5시부터 12월 16일 오후 11시 59분까지 진행됩니다.",
       "descriptionTranslation": {
@@ -6938,20 +6938,15 @@
           "name": "primary",
           "url": "https://leekduck.com/events/december-communityday2026",
           "official": false
-        },
-        {
-          "name": "secondary",
-          "url": "https://leekduck.com/events/december-communityday2026",
-          "official": false
         }
       ],
       "officialVerification": null,
       "warnings": [],
       "conflicts": [],
       "firstSeen": "2026-11-10T15:54:04.487408+00:00",
-      "updatedAt": "2026-11-21T02:02:03.036829+00:00",
-      "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "updatedAt": "2026-12-15T15:19:18.258080+00:00",
+      "change": "modified",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "ended",
       "descriptionKo": "2026년 커뮤니티 데이의 포켓몬이 연말 축제를 위해 돌아옵니다!\n올해가 거의 저물어 가고 있습니다. 올해 커뮤니티 데이 동안 모두가 즐겼던 모든 재미를 되돌아볼 때가 되었네요. 커뮤니티 데이를 놓치셨다면, 지금이 바로 따라잡을 기회입니다!\n2026년 마지막 커뮤니티 데이는 2026년 12월 12일 토요일과 12월 13일 일요일, 현지 시간 오후 2시부터 오후 5시까지 이틀에 걸쳐 진행됩니다.\n참고: 1일차와 2일차의 유일한 차이점은 야생에서 포켓몬이 더 자주 출현한다는 것입니다.",
       "descriptionTranslation": {
@@ -7009,7 +7004,7 @@
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "ended",
       "descriptionKo": "다이맥스 이브이는 2026년 12월 14일부터 2026년 12월 20일까지 맥스 배틀에 등장할 수 있습니다.\n이 다이맥스 포켓몬은 데이드림 데스티네이션 전역의 맥스 배틀에 등장할 수 있습니다. 맥스 배틀은 월요일 오전 6시부터 오후 9시(현지 시간)까지 이용할 수 있습니다.\n- 파워 스팟이 더 자주 새로 고침됩니다.\n- 주중 다른 요일과 비교해 월요일에는 추가 파워 스팟이 활성화됩니다.\n- 맥스 배틀은 다양한 다이맥스 포켓몬이 등장하도록 교체됩니다.\n2026년 12월 14일, 특집 다이맥스 포켓몬은 이브이입니다.\n- 이브이",
       "descriptionTranslation": {
@@ -7034,8 +7029,12 @@
       "timeZone": "Asia/Seoul",
       "region": "글로벌 / 한국",
       "regional": false,
-      "description": "Choose Your Path Timed Research gives you the freedom to explore Pokémon GO your way during non-event weeks!\nDuring a Choose Your Path Timed Research week, you’ll be able to select one of three paths: Explore, Catch, or Battle. Your choice will shape the Timed Research tasks and bonuses throughout the week.\nYou may have different research opportunities than other Trainers.",
-      "bonuses": [],
+      "description": "Choose Your Path Timed Research gives you the freedom to explore Pokémon GO your way during non-event weeks!\nDuring a Choose Your Path Timed Research week, you’ll be able to select one of three paths: Explore, Catch, or Battle. Your choice will shape the Timed Research tasks and bonuses throughout the week.",
+      "bonuses": [
+        "Battle (Team GO Rocket) — Extra Mysterious Components from Team GO Rocket Grunts",
+        "Catch (Candy) — Additional Candy for catching Pokémon with Nice Throws or better",
+        "Explore (Hatch) — 1/2 Egg Hatch Distance"
+      ],
       "pokemon": [],
       "image": "https://cdn.leekduck.com/assets/img/events/choose-your-path-daydream-destinations-2026.jpg",
       "sources": [
@@ -7054,16 +7053,20 @@
       "warnings": [],
       "conflicts": [],
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
-      "updatedAt": "2026-12-03T20:56:17.604580+00:00",
-      "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "updatedAt": "2026-12-15T15:19:18.258080+00:00",
+      "change": "modified",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
-      "descriptionKo": "나만의 경로 선택 이벤트가 없는 주간에는 시간제 리서치를 통해 나만의 방식으로 Pokémon GO를 탐험할 수 있습니다!\n'나만의 경로 선택' 시간 제한 리서치 주간에는 탐험, 포획, 배틀 중 하나의 경로를 선택할 수 있습니다. 선택하신 경로에 따라 한 주 동안 진행되는 시간 제한 리서치 과제와 보너스가 달라집니다.\n다른 트레이너와는 다른 연구 기회를 가질 수 있습니다.",
+      "descriptionKo": "원하는 경로 선택 이벤트가 없는 주간에는 시간 제한 리서치를 통해 원하는 방식으로 Pokémon GO를 탐험할 수 있습니다!\n'나만의 경로 선택' 시간 제한 리서치 주간에는 탐험, 포획, 배틀 중 하나의 경로를 선택할 수 있습니다. 선택하신 경로에 따라 한 주 동안의 시간 제한 리서치 과제와 보너스가 달라집니다.",
       "descriptionTranslation": {
         "state": "automatic",
-        "sourceHash": "eea9e17df02411a41df6968d50955ab57fc3792bf6f56546c9104ff553cfb089"
+        "sourceHash": "6c110b66bee0a0885d90f6ba9e893d9d862d8ac4f395d667104b255a5b774b84"
       },
-      "bonusesKo": []
+      "bonusesKo": [
+        "배틀(팀 GO 로켓) — 팀 GO 로켓 졸개로부터 얻는 추가 신비한 부품",
+        "포획(사탕) — '좋은 던지기' 이상으로 포켓몬을 포획하면 추가 사탕을 얻을 수 있습니다.",
+        "탐험(부화) — 1/2 알 부화 거리"
+      ]
     },
     {
       "id": "ada014fe17cff4d4",
@@ -7103,7 +7106,7 @@
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "울트라 리그: 메가 에디션과 홀리데이 컵: 그레이트 리그 에디션은 2026년 12월 15일 오후 1시부터 2026년 12월 22일 오후 1시(태평양 표준시 기준)까지 진행됩니다.\n- 참가하려면 포켓몬의 CP가 2,500 이하여야 합니다.\n- 메가진화한 포켓몬은 허용됩니다.\n- 참가하려면 포켓몬의 CP가 1,500 이하이어야 합니다.\n- 노말, 풀, 전기, 비행, 얼음, 고스트 타입의 포켓몬만 참가할 수 있습니다.",
       "descriptionTranslation": {
@@ -7157,7 +7160,7 @@
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "호우는 2026년 12월 16일부터 2026년 12월 22일까지 5성 레이드 배틀에 등장합니다.\n레이드 보스는 현지 시간으로 오전 6시에 변경됩니다.\n또한 12월 16일 오후 6시부터 오후 7시(현지 시간)까지 호오가 등장하는 레이드 아워가 진행됩니다.",
       "descriptionTranslation": {
@@ -7211,7 +7214,7 @@
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "메가 스카모리는 2026년 12월 16일 오전 6시부터 2026년 12월 22일 오후 10시(현지 시간)까지 메가 레이드에 등장합니다.\n레이드 보스는 현지 시간으로 오전 6시에 변경됩니다.",
       "descriptionTranslation": {
@@ -7258,7 +7261,7 @@
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "호오가 등장하는 레이드 아워는 현지 시간 오후 6시부터 오후 7시까지 진행될 예정입니다. 이 시간 동안 별 5개 레이드가 더 많이 등장합니다.",
       "descriptionTranslation": {
@@ -7312,7 +7315,7 @@
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "포켓몬 스포트라이트 아워는 현지 시간 오후 6시에 1시간 동안 다른 포켓몬과 특별 보너스를 선보입니다.\n12월 17일: 특집 포켓몬은 얼음땡이고 특별 보너스는 진화 XP 2배입니다.",
       "descriptionTranslation": {
@@ -7397,7 +7400,7 @@
       "firstSeen": "2026-12-01T09:47:16.081143+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "2026년 12월 19일, 클론 스페셜 레이드 데이에 갑옷을 두른 뮤츠와 클론 포켓몬이 돌아옵니다! 이 종일 이벤트에서는 현지 시간 오후 2시부터 오후 5시까지 레이드에서 클론 포켓몬과 갑옷을 두른 뮤츠가 등장합니다.",
       "descriptionTranslation": {
@@ -7495,7 +7498,7 @@
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "다이맥스 알로라 뚜벅쵸는 2026년 12월 21일부터 2026년 12월 27일까지 맥스 배틀에 등장할 수 있습니다.\n이 다이맥스 포켓몬은 데이드림 데스티네이션 전역의 맥스 배틀에 등장할 수 있습니다. 맥스 배틀은 월요일 오전 6시부터 오후 9시(현지 시간)까지 이용할 수 있습니다.\n- 파워 스팟이 더 자주 새로 고쳐집니다.\n- 주중 다른 요일과 비교해 월요일에는 추가 파워 스팟이 활성화됩니다.\n- 맥스 배틀은 다양한 다이맥스 포켓몬이 등장하도록 교체됩니다.\n2026년 12월 21일, 추천 다이맥스 포켓몬은 알로라 모습의 모래두지입니다.\n- 알로라 꼬렛",
       "descriptionTranslation": {
@@ -7638,7 +7641,7 @@
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "연말연시 의상을 입은 탱글탱글, 탱그리드, 팔데아 우파, 클로다이어와 함께 겨울 휴가를 즐겨보세요! 빛나는 뽀뽀풀이 처음 등장하고, 메가 얼음귀신은 슈퍼 최대 레벨에 도달할 수 있으며, 이벤트 GO 패스는 보상과 마일스톤 보너스를 제공합니다.\n이벤트는 2026년 12월 22일 오전 10시부터 2026년 12월 28일 오후 8시(현지 시각)까지 진행됩니다.",
       "descriptionTranslation": {
@@ -7690,7 +7693,7 @@
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "마스터 리그: 메가 에디션 및 홀리데이 컵: 그레이트 리그 에디션은 2026년 12월 22일 오후 1시부터 2026년 12월 29일 오후 1시(태평양 표준시 기준)까지 진행됩니다.\n또한 트레이너는 승리 보상으로 별의 먼지를 4배 더 받게 됩니다(세트 종료 보상은 여기에 포함되지 않습니다).\n- CP 한도 없음.\n- 메가진화한 포켓몬은 허용됩니다.\n- 참가하려면 포켓몬의 CP가 1,500 이하이어야 합니다.\n- 노멀, 풀, 전기, 비행, 얼음, 고스트 타입의 포켓몬만 참여할 수 있습니다.",
       "descriptionTranslation": {
@@ -7744,7 +7747,7 @@
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "루기아는 2026년 12월 23일부터 2026년 12월 29일까지 5성 레이드 배틀에 등장합니다.\n레이드 보스는 현지 시간 오전 6시에 변경됩니다.\n또한 12월 23일 오후 6시부터 오후 7시(현지 시간)까지 루기아 레이드 아워가 진행됩니다.",
       "descriptionTranslation": {
@@ -7798,7 +7801,7 @@
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "메가 얼음귀신은 현지 시간 기준 2026년 12월 23일 오전 6시부터 2026년 12월 29일 오후 10시까지 메가 레이드에 등장합니다.\n레이드 보스는 현지 시간으로 오전 6시에 변경됩니다.",
       "descriptionTranslation": {
@@ -7845,7 +7848,7 @@
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "루기아 레이드 아워는 현지 시간 오후 6시부터 오후 7시까지 진행될 예정입니다. 이 시간 동안 5성 레이드가 더 많이 등장합니다.",
       "descriptionTranslation": {
@@ -7899,7 +7902,7 @@
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "포켓몬 스포트라이트 아워는 현지 시간 오후 6시에 1시간 동안 다른 포켓몬과 특별 보너스를 선보입니다.\n12월 24일: 특집 포켓몬은 데리버드이며, 특별 보너스는 2배의 포획 경험치입니다.",
       "descriptionTranslation": {
@@ -7959,7 +7962,7 @@
       "firstSeen": "2026-12-04T10:35:21.979220+00:00",
       "updatedAt": "2026-12-04T10:35:21.979220+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "고고림 부화의 날에는 2km 알에서 더 많은 고고림이 부화하며, 빛나는 고고림이 부화할 확률이 높아집니다!\n빙빙골 출현의 날 이벤트는 2026년 12월 26일 오전 11시부터 오후 5시(현지 시간)까지 진행됩니다.",
       "descriptionTranslation": {
@@ -8061,7 +8064,7 @@
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "다이맥스 잉어킹은 2026년 12월 28일부터 2027년 1월 3일까지 맥스 배틀에 등장할 수 있습니다.\n이 다이맥스 포켓몬은 데이드림 데스티네이션 전역의 맥스 배틀에 등장할 수 있습니다. 맥스 배틀은 월요일 오전 6시부터 오후 9시(현지 시간)까지 이용할 수 있습니다.\n- 파워 스팟이 더 자주 새로 고침됩니다.\n- 주중 다른 요일과 비교해 월요일에는 추가 파워 스팟이 활성화됩니다.\n- 맥스 배틀은 다양한 다이맥스 포켓몬을 선보이기 위해 교체됩니다.\n2026년 12월 28일, 추천 다이맥스 포켓몬은 잉어킹입니다.\n- 잉어킹",
       "descriptionTranslation": {
@@ -8275,7 +8278,7 @@
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-08T07:01:19.983915+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "Pokémon GO의 새해 이벤트를 통해 2027년의 시작을 축하하세요! 분기형 시간제 리서치 경로를 선택하고, 별 1개 레이드에서 코스튬을 입은 포켓몬과 배틀하고, 2km 알에서 아기 포켓몬을 부화시키고, 더 높은 보장된 행운의 교환 한도를 누리세요.\n이벤트는 2026년 12월 29일 오전 10시부터 2027년 1월 4일 오후 8시(현지 시각)까지 진행됩니다.",
       "descriptionTranslation": {
@@ -8326,7 +8329,7 @@
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "그레이트 리그: 메가 에디션, 울트라 리그: 메가 에디션, 마스터 리그: 메가 에디션은 2026년 12월 29일 오후 1시부터 2027년 1월 5일 오후 1시(태평양 표준시 기준)까지 진행됩니다.\n또한 트레이너는 승리 보상으로 별의 모래를 4배 더 받게 됩니다(세트 종료 보상은 여기에 포함되지 않습니다).\n- 참가하려면 포켓몬의 CP가 1,500 이하여야 합니다.\n- 메가진화한 포켓몬은 허용됩니다.\n- 참가하려면 포켓몬의 CP가 2,500 이하여야 합니다.\n- 메가진화한 포켓몬은 허용됩니다.\n- CP 한도 없음.\n- 메가진화한 포켓몬은 허용됩니다.",
       "descriptionTranslation": {
@@ -8386,7 +8389,7 @@
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "메가 파치라곤 2026년 12월 30일 오전 6시부터 2027년 1월 5일 오후 10시(현지 시간)까지 메가 레이드에 등장합니다.\n레이드 보스는 현지 시간으로 오전 6시에 변경됩니다.",
       "descriptionTranslation": {
@@ -8452,7 +8455,7 @@
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "토네로스(영물폼), 볼트로스(영물폼), 랜드로스(영물폼)는 2026년 12월 30일부터 2027년 1월 5일까지 5성 레이드 배틀에 등장합니다.\n레이드 보스는 현지 시간으로 오전 6시에 변경됩니다.\n또한 12월 30일 오후 6시부터 오후 7시(현지 시간)까지 토네로스(영물폼), 볼트로스(영물폼), 랜드로스(영물폼)가 등장하는 레이드 아워가 진행됩니다.",
       "descriptionTranslation": {
@@ -8499,7 +8502,7 @@
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "토네로스(영물폼), 볼트로스(영물폼), 랜드로스(영물폼)가 등장하는 레이드 아워가 현지 시간 오후 6시부터 오후 7시까지 예정되어 있습니다. 이 시간 동안 5성 레이드가 증가할 예정입니다.",
       "descriptionTranslation": {
@@ -8559,7 +8562,7 @@
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "포켓몬 스포트라이트 아워는 현지 시간 오후 6시에 1시간 동안 다른 포켓몬과 특별 보너스를 선보입니다.\n12월 31일: 특집 포켓몬은 플러스르와 마이너이며 특별 보너스는 포획 사탕 2배입니다.",
       "descriptionTranslation": {
@@ -8570,8 +8573,8 @@
     },
     {
       "id": "44f52009bf8d62e5",
-      "name": "January 커뮤니티 데이 Classic",
-      "originalName": "January Community Day Classic",
+      "name": "Treecko 커뮤니티 데이 Classic",
+      "originalName": "Treecko Community Day Classic",
       "translationComplete": false,
       "category": "커뮤니티 데이",
       "categoryOriginal": "Community Day",
@@ -8584,10 +8587,22 @@
       "timeZone": "Asia/Seoul",
       "region": "글로벌 / 한국",
       "regional": false,
-      "description": "The January Community Day Classic event will take place on January 2, 2027 from 2 pm to 5 pm. Stay tuned for more details.",
-      "bonuses": [],
-      "pokemon": [],
-      "image": "https://cdn.leekduck.com/assets/img/events/cd-default.jpg",
+      "description": "Treecko, the Wood Gecko Pokémon, will be featured during January Community Day Classic!\nThe event takes place on Saturday, January 2, 2027, from 2:00 p.m. to 5:00 p.m. local time.",
+      "bonuses": [
+        "1-hour Lures**",
+        "3-hour Incense*",
+        "3x Catch XP",
+        "Increased Spawns"
+      ],
+      "pokemon": [
+        {
+          "name": "Treecko",
+          "nameKo": "Treecko",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_252_00.png",
+          "shiny": true
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-02-january-communitydayclassic2027/treecko-community-day-classic.jpg",
       "sources": [
         {
           "name": "primary",
@@ -8604,14 +8619,113 @@
       "warnings": [],
       "conflicts": [],
       "firstSeen": "2026-11-10T15:54:04.487408+00:00",
-      "updatedAt": "2026-11-10T15:54:04.487408+00:00",
-      "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "updatedAt": "2026-12-15T15:19:18.258080+00:00",
+      "change": "modified",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
-      "descriptionKo": "1월 커뮤니티 데이 클래식 이벤트는 2027년 1월 2일 오후 2시부터 오후 5시까지 진행됩니다. 자세한 내용은 추후에 안내해 드리겠습니다.",
+      "descriptionKo": "나무도마뱀 포켓몬인 나무지기가 1월 커뮤니티 데이 클래식에 등장합니다!\n이 이벤트는 현지 시각으로 2027년 1월 2일 토요일 오후 2시부터 오후 5시까지 진행됩니다.",
       "descriptionTranslation": {
         "state": "automatic",
-        "sourceHash": "f0106e77f8faf7a7408eeff14b20e6c7d15457b2dad6588eb8e834e24cb033b0"
+        "sourceHash": "05e001fb68a4d2fde46a13f241ae894ab7779a14215f09505c42325ad16290f6"
+      },
+      "bonusesKo": [
+        "1시간 루어**",
+        "3시간 향*",
+        "포획 XP 3배",
+        "야생 포켓몬 등장 증가"
+      ]
+    },
+    {
+      "id": "53938426c847a2c7",
+      "name": "다이맥스 Roggenrola 맥스 먼데이",
+      "originalName": "Dynamax Roggenrola during Max Monday",
+      "translationComplete": false,
+      "category": "맥스 먼데이",
+      "categoryOriginal": "Max Mondays",
+      "raidType": "다이맥스",
+      "start": "2027-01-04T06:00:00+09:00",
+      "end": "2027-01-04T21:00:00+09:00",
+      "rawStart": "2027-01-04T06:00:00",
+      "rawEnd": "2027-01-04T21:00:00",
+      "timeZoneType": "local",
+      "timeZone": "Asia/Seoul",
+      "region": "글로벌 / 한국",
+      "regional": false,
+      "description": "Dynamax Roggenrola may appear in Max Battles from January 4, 2027 through January 10, 2027.\nDuring Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.\n- Power Spots will refresh more frequently.\n- Additional Power Spots will be active on Mondays compared to the rest of the week.\n- Max Battles will rotate to feature different Dynamax Pokémon.\n- Roggenrola",
+      "bonuses": [],
+      "pokemon": [],
+      "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+      "sources": [
+        {
+          "name": "primary",
+          "url": "https://leekduck.com/events/max-mondays-2027-01-04",
+          "official": false
+        },
+        {
+          "name": "secondary",
+          "url": "https://leekduck.com/events/max-mondays-2027-01-04",
+          "official": false
+        }
+      ],
+      "officialVerification": null,
+      "warnings": [],
+      "conflicts": [],
+      "firstSeen": "2026-12-15T15:19:18.258080+00:00",
+      "updatedAt": "2026-12-15T15:19:18.258080+00:00",
+      "change": "new",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
+      "lifecycle": "scheduled",
+      "descriptionKo": "다이맥스 바닐푸딩은 2027년 1월 4일부터 2027년 1월 10일까지 맥스 배틀에 등장할 수 있습니다.\n몽상 속 여행지 이벤트 기간 동안, 최대 배틀은 현지 시간으로 월요일 오전 6시부터 오후 9시까지 이용할 수 있습니다.\n- 파워 스팟이 더 자주 새로 고침됩니다.\n- 주중 다른 요일과 비교해 월요일에는 추가 파워 스팟이 활성화됩니다.\n- 맥스 배틀은 다양한 다이맥스 포켓몬을 선보이기 위해 교체됩니다.\n- 돌헨진",
+      "descriptionTranslation": {
+        "state": "automatic",
+        "sourceHash": "4f0149059f4ffd1c68acd73068214fe46feec037d62890b17045088ee109b54e"
+      },
+      "bonusesKo": []
+    },
+    {
+      "id": "1e955fab2146eede",
+      "name": "Winter Marathon: Warming Up",
+      "originalName": "Winter Marathon: Warming Up",
+      "translationComplete": false,
+      "category": "이벤트",
+      "categoryOriginal": "Event",
+      "raidType": "기타",
+      "start": "2027-01-05T10:00:00+09:00",
+      "end": "2027-01-11T20:00:00+09:00",
+      "rawStart": "2027-01-05T10:00:00",
+      "rawEnd": "2027-01-11T20:00:00",
+      "timeZoneType": "local",
+      "timeZone": "Asia/Seoul",
+      "region": "글로벌 / 한국",
+      "regional": false,
+      "description": "Winter Marathon: Warming Up is scheduled for January 5–11, 2027. Times are provisional. Stay tuned for event details.",
+      "bonuses": [],
+      "pokemon": [],
+      "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+      "sources": [
+        {
+          "name": "primary",
+          "url": "https://leekduck.com/events/winter-marathon-warming-up-2027",
+          "official": false
+        },
+        {
+          "name": "secondary",
+          "url": "https://leekduck.com/events/winter-marathon-warming-up-2027",
+          "official": false
+        }
+      ],
+      "officialVerification": null,
+      "warnings": [],
+      "conflicts": [],
+      "firstSeen": "2026-12-15T15:19:18.258080+00:00",
+      "updatedAt": "2026-12-15T15:19:18.258080+00:00",
+      "change": "new",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
+      "lifecycle": "scheduled",
+      "descriptionKo": "윈터 마라톤: 워밍업은 2027년 1월 5~11일에 개최될 예정입니다. 시간은 잠정적입니다. 이벤트 세부 사항을 계속 확인해 주세요.",
+      "descriptionTranslation": {
+        "state": "automatic",
+        "sourceHash": "43850283b7a69a47cbf6c7194af81710f3d3be140f34a32f5e052ab81cb7d54b"
       },
       "bonusesKo": []
     },
@@ -8653,12 +8767,221 @@
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "슈퍼 리그: 메가 에디션과 격투 컵: 슈퍼 리그 에디션은 2027년 1월 5일 오후 1시부터 2027년 1월 12일 오후 1시(태평양 표준시 기준)까지 진행됩니다.\n- 참가하려면 포켓몬의 CP가 1,500 이하여야 합니다.\n- 메가진화한 포켓몬은 허용됩니다.\n- 참가하려면 포켓몬의 CP가 1,500 이하이어야 합니다.\n- 격투타입 포켓몬만 참여할 수 있습니다.\n- 비행, 에스퍼, 고스트 타입의 포켓몬은 사용할 수 없습니다.",
       "descriptionTranslation": {
         "state": "automatic",
         "sourceHash": "95a4daa84ddf3eeaacd451111a1168fb6ec23bc0b0c48b1eb648573357bc21b1"
+      },
+      "bonusesKo": []
+    },
+    {
+      "id": "94fc64173d765383",
+      "name": "Mega Latios 메가 레이드",
+      "originalName": "Mega Latios in Mega Raids",
+      "translationComplete": false,
+      "category": "레이드",
+      "categoryOriginal": "Raid Battles",
+      "raidType": "메가",
+      "start": "2027-01-06T06:00:00+09:00",
+      "end": "2027-01-12T22:00:00+09:00",
+      "rawStart": "2027-01-06T06:00:00",
+      "rawEnd": "2027-01-12T22:00:00",
+      "timeZoneType": "local",
+      "timeZone": "Asia/Seoul",
+      "region": "글로벌 / 한국",
+      "regional": false,
+      "description": "Mega Latios will appear in Mega Raids from January 6, 2027 through January 12, 2027.\nRaid bosses change at 6:00 a.m. local time.\nMega Latios Raid Hour will take place on January 6 from 6:00 p.m. to 7:00 p.m. local time.",
+      "bonuses": [],
+      "pokemon": [
+        {
+          "name": "Mega Latios",
+          "nameKo": "Mega Latios",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm381.fMEGA.s.icon.png",
+          "shiny": true
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/events/mega-latios-mega-latias.jpg",
+      "sources": [
+        {
+          "name": "primary",
+          "url": "https://leekduck.com/events/mega-latios-in-mega-raids-january-2027",
+          "official": false
+        },
+        {
+          "name": "secondary",
+          "url": "https://leekduck.com/events/mega-latios-in-mega-raids-january-2027",
+          "official": false
+        }
+      ],
+      "officialVerification": null,
+      "warnings": [],
+      "conflicts": [],
+      "firstSeen": "2026-12-15T15:19:18.258080+00:00",
+      "updatedAt": "2026-12-15T15:19:18.258080+00:00",
+      "change": "new",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
+      "lifecycle": "scheduled",
+      "descriptionKo": "메가 라티오스가 2027년 1월 6일부터 2027년 1월 12일까지 메가 레이드에 등장합니다.\n레이드 보스는 현지 시간 오전 6시에 변경됩니다.\n메가 라티오스 레이드 아워는 1월 6일 오후 6시부터 오후 7시(현지 시간)까지 진행됩니다.",
+      "descriptionTranslation": {
+        "state": "automatic",
+        "sourceHash": "ed7c7b5b1a727a76576bc12280d19d49a2d6b590183b74b58d48daac10f1037a"
+      },
+      "bonusesKo": []
+    },
+    {
+      "id": "4c7f46f404993015",
+      "name": "Shadow 펄기아 그림자 레이드",
+      "originalName": "Shadow Palkia in Shadow Raids",
+      "translationComplete": false,
+      "category": "레이드",
+      "categoryOriginal": "Raid Battles",
+      "raidType": "그림자",
+      "start": "2027-01-06T06:00:00+09:00",
+      "end": "2027-02-02T22:00:00+09:00",
+      "rawStart": "2027-01-06T06:00:00",
+      "rawEnd": "2027-02-02T22:00:00",
+      "timeZoneType": "local",
+      "timeZone": "Asia/Seoul",
+      "region": "글로벌 / 한국",
+      "regional": false,
+      "description": "Shadow Palkia will appear in five-star Shadow Raids from January 6, 2027 through February 2, 2027.",
+      "bonuses": [],
+      "pokemon": [
+        {
+          "name": "Palkia",
+          "nameKo": "펄기아",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_484_00.png",
+          "shiny": false
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/events/palkiaraid.jpg",
+      "sources": [
+        {
+          "name": "primary",
+          "url": "https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027",
+          "official": false
+        },
+        {
+          "name": "secondary",
+          "url": "https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027",
+          "official": false
+        }
+      ],
+      "officialVerification": null,
+      "warnings": [],
+      "conflicts": [],
+      "firstSeen": "2026-12-15T15:19:18.258080+00:00",
+      "updatedAt": "2026-12-15T15:19:18.258080+00:00",
+      "change": "new",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
+      "lifecycle": "scheduled",
+      "descriptionKo": "그림자 펄기아가 2027년 1월 6일부터 2027년 2월 2일까지 5성 그림자 레이드에 등장합니다.",
+      "descriptionTranslation": {
+        "state": "automatic",
+        "sourceHash": "ad37c962c982f0a471b940ef5dcb1f46bf3ae2e03b9709e5ee0865f46b4c69f9"
+      },
+      "bonusesKo": []
+    },
+    {
+      "id": "26644f04e5849ea6",
+      "name": "Mega Latios 레이드 아워",
+      "originalName": "Mega Latios Raid Hour",
+      "translationComplete": false,
+      "category": "레이드 아워",
+      "categoryOriginal": "Raid Hour",
+      "raidType": "메가",
+      "start": "2027-01-06T18:00:00+09:00",
+      "end": "2027-01-06T19:00:00+09:00",
+      "rawStart": "2027-01-06T18:00:00",
+      "rawEnd": "2027-01-06T19:00:00",
+      "timeZoneType": "local",
+      "timeZone": "Asia/Seoul",
+      "region": "글로벌 / 한국",
+      "regional": false,
+      "description": "A Raid Hour featuring Mega Latios is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in Mega Raids during this hour.",
+      "bonuses": [],
+      "pokemon": [],
+      "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+      "sources": [
+        {
+          "name": "primary",
+          "url": "https://leekduck.com/events/raidhour20270106",
+          "official": false
+        },
+        {
+          "name": "secondary",
+          "url": "https://leekduck.com/events/raidhour20270106",
+          "official": false
+        }
+      ],
+      "officialVerification": null,
+      "warnings": [],
+      "conflicts": [],
+      "firstSeen": "2026-12-15T15:19:18.258080+00:00",
+      "updatedAt": "2026-12-15T15:19:18.258080+00:00",
+      "change": "new",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
+      "lifecycle": "scheduled",
+      "descriptionKo": "메가 라티오스가 등장하는 레이드 아워가 현지 시간 오후 6시부터 오후 7시까지 예정되어 있습니다. 이 시간 동안 해당 포켓몬이 메가 레이드에 더 자주 등장합니다.",
+      "descriptionTranslation": {
+        "state": "automatic",
+        "sourceHash": "63df86e08d4954be96a321db3a393e20f91167429d456f6f05a6db66764c73cf"
+      },
+      "bonusesKo": []
+    },
+    {
+      "id": "9ece36b6d053fcd6",
+      "name": "알통몬 스포트라이트 아워",
+      "originalName": "Machop Spotlight Hour",
+      "translationComplete": true,
+      "category": "스포트라이트 아워",
+      "categoryOriginal": "Pokémon Spotlight Hour",
+      "raidType": "기타",
+      "start": "2027-01-07T18:00:00+09:00",
+      "end": "2027-01-07T19:00:00+09:00",
+      "rawStart": "2027-01-07T18:00:00",
+      "rawEnd": "2027-01-07T19:00:00",
+      "timeZoneType": "local",
+      "timeZone": "Asia/Seoul",
+      "region": "글로벌 / 한국",
+      "regional": false,
+      "description": "Machop will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 7. The special bonus is 2× Transfer Candy.",
+      "bonuses": [],
+      "pokemon": [
+        {
+          "name": "Machop",
+          "nameKo": "알통몬",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_066_00.png",
+          "shiny": true
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+      "sources": [
+        {
+          "name": "primary",
+          "url": "https://leekduck.com/events/pokemonspotlighthour2027-01-07",
+          "official": false
+        },
+        {
+          "name": "secondary",
+          "url": "https://leekduck.com/events/pokemonspotlighthour2027-01-07",
+          "official": false
+        }
+      ],
+      "officialVerification": null,
+      "warnings": [],
+      "conflicts": [],
+      "firstSeen": "2026-12-15T15:19:18.258080+00:00",
+      "updatedAt": "2026-12-15T15:19:18.258080+00:00",
+      "change": "new",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
+      "lifecycle": "scheduled",
+      "descriptionKo": "1월 7일 현지 시간 오후 6시부터 오후 7시까지 야생에서 주뱃이 더 자주 나타납니다. 특별 보너스는 전송 사탕 2배입니다.",
+      "descriptionTranslation": {
+        "state": "automatic",
+        "sourceHash": "eb1c1330aa94cb102b15cb349423daa31649fe2fd24404b3b3928ba5def9e0d5"
       },
       "bonusesKo": []
     },
@@ -8700,12 +9023,59 @@
       "firstSeen": "2026-11-10T15:54:04.487408+00:00",
       "updatedAt": "2026-11-10T15:54:04.487408+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "슈퍼 메가 레이드 데이 이벤트는 2027년 1월 9일 오후 2시부터 오후 5시까지 진행됩니다. 자세한 내용은 추후에 안내해 드리겠습니다.",
       "descriptionTranslation": {
         "state": "automatic",
         "sourceHash": "27eda59a8660c481e8f50602a4ddabe84a194eba1794b7c5d5cb2c2a25c11089"
+      },
+      "bonusesKo": []
+    },
+    {
+      "id": "f354ebfef7f8a8ad",
+      "name": "다이맥스 Slowpoke 맥스 먼데이",
+      "originalName": "Dynamax Slowpoke during Max Monday",
+      "translationComplete": false,
+      "category": "맥스 먼데이",
+      "categoryOriginal": "Max Mondays",
+      "raidType": "다이맥스",
+      "start": "2027-01-11T06:00:00+09:00",
+      "end": "2027-01-11T21:00:00+09:00",
+      "rawStart": "2027-01-11T06:00:00",
+      "rawEnd": "2027-01-11T21:00:00",
+      "timeZoneType": "local",
+      "timeZone": "Asia/Seoul",
+      "region": "글로벌 / 한국",
+      "regional": false,
+      "description": "Dynamax Slowpoke may appear in Max Battles from January 11, 2027 through January 17, 2027.\nDuring Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.\n- Power Spots will refresh more frequently.\n- Additional Power Spots will be active on Mondays compared to the rest of the week.\n- Max Battles will rotate to feature different Dynamax Pokémon.\n- Slowpoke",
+      "bonuses": [],
+      "pokemon": [],
+      "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+      "sources": [
+        {
+          "name": "primary",
+          "url": "https://leekduck.com/events/max-mondays-2027-01-11",
+          "official": false
+        },
+        {
+          "name": "secondary",
+          "url": "https://leekduck.com/events/max-mondays-2027-01-11",
+          "official": false
+        }
+      ],
+      "officialVerification": null,
+      "warnings": [],
+      "conflicts": [],
+      "firstSeen": "2026-12-15T15:19:18.258080+00:00",
+      "updatedAt": "2026-12-15T15:19:18.258080+00:00",
+      "change": "new",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
+      "lifecycle": "scheduled",
+      "descriptionKo": "다이맥스 멍청이는 2027년 1월 11일부터 2027년 1월 17일까지 맥스 배틀에 등장할 수 있습니다.\n몽상 속 여행지 이벤트 기간 동안, 최대 배틀은 현지 시간으로 월요일 오전 6시부터 오후 9시까지 이용할 수 있습니다.\n- 파워 스팟이 더 자주 새로 고침됩니다.\n- 주중 다른 요일과 비교해 월요일에는 추가 파워 스팟이 활성화됩니다.\n- 맥스 배틀은 다양한 다이맥스 포켓몬이 등장하도록 교체됩니다.\n- 느긋한 사람",
+      "descriptionTranslation": {
+        "state": "automatic",
+        "sourceHash": "1495b2603a8ff76bc06e34fbe767844712612ccb48bb98bc4e8b53ca2646c45c"
       },
       "bonusesKo": []
     },
@@ -8747,7 +9117,7 @@
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "나만의 경로 선택 이벤트가 없는 주간에는 시간제 리서치를 통해 나만의 방식으로 Pokémon GO를 탐험할 수 있습니다!\n'나만의 경로 선택' 시간 제한 리서치 주간에는 탐험, 포획, 배틀 중 하나의 경로를 선택할 수 있습니다. 선택하신 경로에 따라 한 주 동안 진행되는 시간 제한 리서치 과제와 보너스가 달라집니다.\n다른 트레이너와는 다른 연구 기회를 가질 수 있습니다.",
       "descriptionTranslation": {
@@ -8794,12 +9164,167 @@
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "슈퍼 리그: 메가 에디션과 정글컵: 슈퍼 리그 에디션은 2027년 1월 12일 오후 1시부터 2027년 1월 19일 오후 1시(태평양 표준시 기준)까지 진행됩니다.\n- 참가하려면 포켓몬의 CP가 2,500 이하이어야 합니다.\n- 메가진화한 포켓몬은 허용됩니다.\n- 참가하려면 포켓몬의 CP가 1,500 이하여야 합니다.\n- 노말, 풀, 전기, 벌레, 비행, 독, 땅, 악 타입의 포켓몬만 참가할 수 있습니다.",
       "descriptionTranslation": {
         "state": "automatic",
         "sourceHash": "07a242328b06cdf7cc23b898ee60ca42eb097d267d173f6c5cce5655f7a8783f"
+      },
+      "bonusesKo": []
+    },
+    {
+      "id": "63c6239b8995140a",
+      "name": "Mega Latias 메가 레이드",
+      "originalName": "Mega Latias in Mega Raids",
+      "translationComplete": false,
+      "category": "레이드",
+      "categoryOriginal": "Raid Battles",
+      "raidType": "메가",
+      "start": "2027-01-13T06:00:00+09:00",
+      "end": "2027-01-19T22:00:00+09:00",
+      "rawStart": "2027-01-13T06:00:00",
+      "rawEnd": "2027-01-19T22:00:00",
+      "timeZoneType": "local",
+      "timeZone": "Asia/Seoul",
+      "region": "글로벌 / 한국",
+      "regional": false,
+      "description": "Mega Latias will appear in Mega Raids from January 13, 2027 through January 19, 2027.\nRaid bosses change at 6:00 a.m. local time.\nMega Latias Raid Hour will take place on January 13 from 6:00 p.m. to 7:00 p.m. local time.",
+      "bonuses": [],
+      "pokemon": [
+        {
+          "name": "Mega Latias",
+          "nameKo": "Mega Latias",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm380.fMEGA.s.icon.png",
+          "shiny": true
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/events/mega-latios-mega-latias.jpg",
+      "sources": [
+        {
+          "name": "primary",
+          "url": "https://leekduck.com/events/mega-latias-in-mega-raids-january-2027",
+          "official": false
+        },
+        {
+          "name": "secondary",
+          "url": "https://leekduck.com/events/mega-latias-in-mega-raids-january-2027",
+          "official": false
+        }
+      ],
+      "officialVerification": null,
+      "warnings": [],
+      "conflicts": [],
+      "firstSeen": "2026-12-15T15:19:18.258080+00:00",
+      "updatedAt": "2026-12-15T15:19:18.258080+00:00",
+      "change": "new",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
+      "lifecycle": "scheduled",
+      "descriptionKo": "메가 라티아스가 2027년 1월 13일부터 2027년 1월 19일까지 메가 레이드에 등장합니다.\n레이드 보스는 현지 시간으로 오전 6시에 변경됩니다.\n메가 라티아스 레이드 아워는 1월 13일 오후 6시부터 오후 7시(현지 시간)까지 진행됩니다.",
+      "descriptionTranslation": {
+        "state": "automatic",
+        "sourceHash": "4cccbdc9a51d0d849ede3f5b373bfef99dcece06c856c92a78d2b9ffed650cb3"
+      },
+      "bonusesKo": []
+    },
+    {
+      "id": "f3072374e7f96a5d",
+      "name": "Mega Latias 레이드 아워",
+      "originalName": "Mega Latias Raid Hour",
+      "translationComplete": false,
+      "category": "레이드 아워",
+      "categoryOriginal": "Raid Hour",
+      "raidType": "메가",
+      "start": "2027-01-13T18:00:00+09:00",
+      "end": "2027-01-13T19:00:00+09:00",
+      "rawStart": "2027-01-13T18:00:00",
+      "rawEnd": "2027-01-13T19:00:00",
+      "timeZoneType": "local",
+      "timeZone": "Asia/Seoul",
+      "region": "글로벌 / 한국",
+      "regional": false,
+      "description": "A Raid Hour featuring Mega Latias is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in Mega Raids during this hour.",
+      "bonuses": [],
+      "pokemon": [],
+      "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+      "sources": [
+        {
+          "name": "primary",
+          "url": "https://leekduck.com/events/raidhour20270113",
+          "official": false
+        },
+        {
+          "name": "secondary",
+          "url": "https://leekduck.com/events/raidhour20270113",
+          "official": false
+        }
+      ],
+      "officialVerification": null,
+      "warnings": [],
+      "conflicts": [],
+      "firstSeen": "2026-12-15T15:19:18.258080+00:00",
+      "updatedAt": "2026-12-15T15:19:18.258080+00:00",
+      "change": "new",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
+      "lifecycle": "scheduled",
+      "descriptionKo": "메가 라티아스가 등장하는 레이드 아워가 현지 시간 오후 6시부터 오후 7시까지 예정되어 있습니다. 이 시간 동안 해당 포켓몬이 메가 레이드에 더 자주 등장합니다.",
+      "descriptionTranslation": {
+        "state": "automatic",
+        "sourceHash": "5714dbdb6e948c78a64718255213f0f1f6401cadb4e84b91a220a914b5054ac6"
+      },
+      "bonusesKo": []
+    },
+    {
+      "id": "0935198190be5a23",
+      "name": "Shroomish 스포트라이트 아워",
+      "originalName": "Shroomish Spotlight Hour",
+      "translationComplete": false,
+      "category": "스포트라이트 아워",
+      "categoryOriginal": "Pokémon Spotlight Hour",
+      "raidType": "기타",
+      "start": "2027-01-14T18:00:00+09:00",
+      "end": "2027-01-14T19:00:00+09:00",
+      "rawStart": "2027-01-14T18:00:00",
+      "rawEnd": "2027-01-14T19:00:00",
+      "timeZoneType": "local",
+      "timeZone": "Asia/Seoul",
+      "region": "글로벌 / 한국",
+      "regional": false,
+      "description": "Shroomish will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 14. The special bonus is 2× Catch Stardust.",
+      "bonuses": [],
+      "pokemon": [
+        {
+          "name": "Shroomish",
+          "nameKo": "Shroomish",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_285_00.png",
+          "shiny": true
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+      "sources": [
+        {
+          "name": "primary",
+          "url": "https://leekduck.com/events/pokemonspotlighthour2027-01-14",
+          "official": false
+        },
+        {
+          "name": "secondary",
+          "url": "https://leekduck.com/events/pokemonspotlighthour2027-01-14",
+          "official": false
+        }
+      ],
+      "officialVerification": null,
+      "warnings": [],
+      "conflicts": [],
+      "firstSeen": "2026-12-15T15:19:18.258080+00:00",
+      "updatedAt": "2026-12-15T15:19:18.258080+00:00",
+      "change": "new",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
+      "lifecycle": "scheduled",
+      "descriptionKo": "1월 14일 현지 시간 오후 6시부터 오후 7시까지 버섯모가 야생에서 더 자주 나타날 것입니다. 특별 보너스는 포획 시 별의 모래 2배입니다.",
+      "descriptionTranslation": {
+        "state": "automatic",
+        "sourceHash": "31dcca33910c883cafa92084e86492c2a5afc4a02ab13bea4b807c3dbe4d4780"
       },
       "bonusesKo": []
     },
@@ -8841,12 +9366,106 @@
       "firstSeen": "2026-11-10T15:54:04.487408+00:00",
       "updatedAt": "2026-11-10T15:54:04.487408+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "1월 커뮤니티 데이 행사는 2027년 1월 16일 오후 2시부터 5시까지 진행됩니다. 자세한 내용은 추후 안내해 드리겠습니다.",
       "descriptionTranslation": {
         "state": "automatic",
         "sourceHash": "214309fdc435810cbad0988ec9d2061f9b6afaf4405c86df34436fced1ea0e67"
+      },
+      "bonusesKo": []
+    },
+    {
+      "id": "415c7697f69bba35",
+      "name": "다이맥스 Mareanie 맥스 먼데이",
+      "originalName": "Dynamax Mareanie during Max Monday",
+      "translationComplete": false,
+      "category": "맥스 먼데이",
+      "categoryOriginal": "Max Mondays",
+      "raidType": "다이맥스",
+      "start": "2027-01-18T06:00:00+09:00",
+      "end": "2027-01-18T21:00:00+09:00",
+      "rawStart": "2027-01-18T06:00:00",
+      "rawEnd": "2027-01-18T21:00:00",
+      "timeZoneType": "local",
+      "timeZone": "Asia/Seoul",
+      "region": "글로벌 / 한국",
+      "regional": false,
+      "description": "Dynamax Mareanie may appear in Max Battles from January 18, 2027 through January 24, 2027.\nDuring Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.\n- Power Spots will refresh more frequently.\n- Additional Power Spots will be active on Mondays compared to the rest of the week.\n- Max Battles will rotate to feature different Dynamax Pokémon.\n- Mareanie",
+      "bonuses": [],
+      "pokemon": [],
+      "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+      "sources": [
+        {
+          "name": "primary",
+          "url": "https://leekduck.com/events/max-mondays-2027-01-18",
+          "official": false
+        },
+        {
+          "name": "secondary",
+          "url": "https://leekduck.com/events/max-mondays-2027-01-18",
+          "official": false
+        }
+      ],
+      "officialVerification": null,
+      "warnings": [],
+      "conflicts": [],
+      "firstSeen": "2026-12-15T15:19:18.258080+00:00",
+      "updatedAt": "2026-12-15T15:19:18.258080+00:00",
+      "change": "new",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
+      "lifecycle": "scheduled",
+      "descriptionKo": "다이맥스 꼬지모가 2027년 1월 18일부터 2027년 1월 24일까지 맥스 배틀에 등장할 수 있습니다.\n몽상 속 여행지 이벤트 기간 동안, 최대 배틀은 현지 시간으로 월요일 오전 6시부터 오후 9시까지 이용할 수 있습니다.\n- 파워 스팟이 더 자주 새로 고침됩니다.\n- 주중 다른 요일과 비교해 월요일에는 추가 파워 스팟이 활성화됩니다.\n- 맥스 배틀은 다양한 다이맥스 포켓몬을 선보이기 위해 교체됩니다.\n- 시드래곤",
+      "descriptionTranslation": {
+        "state": "automatic",
+        "sourceHash": "0d676c54e98f8de61504492fbecf4623ea48cd86b583b90596435d012bef02b6"
+      },
+      "bonusesKo": []
+    },
+    {
+      "id": "4d80d71465c4f27f",
+      "name": "Gone Fishing",
+      "originalName": "Gone Fishing",
+      "translationComplete": false,
+      "category": "이벤트",
+      "categoryOriginal": "Event",
+      "raidType": "기타",
+      "start": "2027-01-19T10:00:00+09:00",
+      "end": "2027-01-25T20:00:00+09:00",
+      "rawStart": "2027-01-19T10:00:00",
+      "rawEnd": "2027-01-25T20:00:00",
+      "timeZoneType": "local",
+      "timeZone": "Asia/Seoul",
+      "region": "글로벌 / 한국",
+      "regional": false,
+      "description": "Gone Fishing is scheduled for January 19–25, 2027. Times are provisional. Stay tuned for event details.",
+      "bonuses": [],
+      "pokemon": [],
+      "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+      "sources": [
+        {
+          "name": "primary",
+          "url": "https://leekduck.com/events/gone-fishing-2027",
+          "official": false
+        },
+        {
+          "name": "secondary",
+          "url": "https://leekduck.com/events/gone-fishing-2027",
+          "official": false
+        }
+      ],
+      "officialVerification": null,
+      "warnings": [],
+      "conflicts": [],
+      "firstSeen": "2026-12-15T15:19:18.258080+00:00",
+      "updatedAt": "2026-12-15T15:19:18.258080+00:00",
+      "change": "new",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
+      "lifecycle": "scheduled",
+      "descriptionKo": "낚시하러 떠나기는 2027년 1월 19일부터 25일까지 진행될 예정입니다. 시간은 잠정적입니다. 이벤트 세부 사항을 계속 확인해 주세요.",
+      "descriptionTranslation": {
+        "state": "automatic",
+        "sourceHash": "d10927094376c087f338ae11f49288530ae3e20396fe2585bc2413726fa11b1a"
       },
       "bonusesKo": []
     },
@@ -8888,12 +9507,245 @@
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "마스터 리그: 메가 에디션 및 마스터 리그는 2027년 1월 19일 오후 1시(태평양 표준시)부터 2027년 1월 26일 오후 1시(태평양 표준시)까지 진행됩니다.\n또한 트레이너는 승리 보상으로 별의 먼지를 4배 더 받게 됩니다(세트 종료 보상은 여기에 포함되지 않습니다).\n- CP 한도 없음.\n- 메가진화한 포켓몬은 허용됩니다.\n- 모든 포켓몬이 대상입니다.",
       "descriptionTranslation": {
         "state": "automatic",
         "sourceHash": "3479580efbeaf69da0d58c2b47ca4666a0de4c004d1421fb8f3e1cf6e679aabf"
+      },
+      "bonusesKo": []
+    },
+    {
+      "id": "b9a43d1318bf2106",
+      "name": "Mega Mawile 메가 레이드",
+      "originalName": "Mega Mawile in Mega Raids",
+      "translationComplete": false,
+      "category": "레이드",
+      "categoryOriginal": "Raid Battles",
+      "raidType": "메가",
+      "start": "2027-01-20T06:00:00+09:00",
+      "end": "2027-01-26T22:00:00+09:00",
+      "rawStart": "2027-01-20T06:00:00",
+      "rawEnd": "2027-01-26T22:00:00",
+      "timeZoneType": "local",
+      "timeZone": "Asia/Seoul",
+      "region": "글로벌 / 한국",
+      "regional": false,
+      "description": "Mega Mawile will appear in Mega Raids from January 20, 2027 through January 26, 2027.\nRaid bosses change at 6:00 a.m. local time.",
+      "bonuses": [],
+      "pokemon": [
+        {
+          "name": "Mega Mawile",
+          "nameKo": "Mega Mawile",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_303_51.png",
+          "shiny": true
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
+      "sources": [
+        {
+          "name": "primary",
+          "url": "https://leekduck.com/events/mega-mawile-in-mega-raids-january-2027",
+          "official": false
+        },
+        {
+          "name": "secondary",
+          "url": "https://leekduck.com/events/mega-mawile-in-mega-raids-january-2027",
+          "official": false
+        }
+      ],
+      "officialVerification": null,
+      "warnings": [],
+      "conflicts": [],
+      "firstSeen": "2026-12-15T15:19:18.258080+00:00",
+      "updatedAt": "2026-12-15T15:19:18.258080+00:00",
+      "change": "new",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
+      "lifecycle": "scheduled",
+      "descriptionKo": "메가 입치트가 2027년 1월 20일부터 2027년 1월 26일까지 메가 레이드에 등장합니다.\n레이드 보스는 현지 시간 오전 6시에 변경됩니다.",
+      "descriptionTranslation": {
+        "state": "automatic",
+        "sourceHash": "a2abaacd42956b6aaeb3e5e785d387de3e067737e29c5fa76f722fd469892f01"
+      },
+      "bonusesKo": []
+    },
+    {
+      "id": "64c1c4d817d01893",
+      "name": "Raikou, Entei, and Suicune 전설 레이드",
+      "originalName": "Raikou, Entei, and Suicune in 5-star Raid Battles",
+      "translationComplete": false,
+      "category": "레이드",
+      "categoryOriginal": "Raid Battles",
+      "raidType": "전설",
+      "start": "2027-01-20T06:00:00+09:00",
+      "end": "2027-01-26T22:00:00+09:00",
+      "rawStart": "2027-01-20T06:00:00",
+      "rawEnd": "2027-01-26T22:00:00",
+      "timeZoneType": "local",
+      "timeZone": "Asia/Seoul",
+      "region": "글로벌 / 한국",
+      "regional": false,
+      "description": "Raikou, Entei, and Suicune will appear in five-star raid battles from January 20, 2027 through January 26, 2027.\nRaid bosses change at 6:00 a.m. local time.\nRaikou, Entei, and Suicune Raid Hour will take place on January 20 from 6:00 p.m. to 7:00 p.m. local time.",
+      "bonuses": [],
+      "pokemon": [
+        {
+          "name": "Entei",
+          "nameKo": "Entei",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_244_00.png",
+          "shiny": true
+        },
+        {
+          "name": "Raikou",
+          "nameKo": "Raikou",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_243_00.png",
+          "shiny": true
+        },
+        {
+          "name": "Suicune",
+          "nameKo": "Suicune",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_245_00.png",
+          "shiny": true
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/events/ultrabonusbeasts.jpg",
+      "sources": [
+        {
+          "name": "primary",
+          "url": "https://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battles-january-2027",
+          "official": false
+        },
+        {
+          "name": "secondary",
+          "url": "https://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battles-january-2027",
+          "official": false
+        }
+      ],
+      "officialVerification": null,
+      "warnings": [],
+      "conflicts": [],
+      "firstSeen": "2026-12-15T15:19:18.258080+00:00",
+      "updatedAt": "2026-12-15T15:19:18.258080+00:00",
+      "change": "new",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
+      "lifecycle": "scheduled",
+      "descriptionKo": "라이코우, 엔테이, 스이쿤이 2027년 1월 20일부터 2027년 1월 26일까지 5성 레이드 배틀에 등장합니다.\n레이드 보스는 현지 시간 오전 6시에 변경됩니다.\n라이코우, 엔테이, 스이쿤 레이드 아워는 현지 시간으로 1월 20일 오후 6시부터 오후 7시까지 진행됩니다.",
+      "descriptionTranslation": {
+        "state": "automatic",
+        "sourceHash": "b406a6470c30f81323c9a96d5d6870190d5ef6d1c6147431ed43594cb31961e0"
+      },
+      "bonusesKo": []
+    },
+    {
+      "id": "a36c321a117162fd",
+      "name": "Raikou, Entei, and Suicune 레이드 아워",
+      "originalName": "Raikou, Entei, and Suicune Raid Hour",
+      "translationComplete": false,
+      "category": "레이드 아워",
+      "categoryOriginal": "Raid Hour",
+      "raidType": "전설",
+      "start": "2027-01-20T18:00:00+09:00",
+      "end": "2027-01-20T19:00:00+09:00",
+      "rawStart": "2027-01-20T18:00:00",
+      "rawEnd": "2027-01-20T19:00:00",
+      "timeZoneType": "local",
+      "timeZone": "Asia/Seoul",
+      "region": "글로벌 / 한국",
+      "regional": false,
+      "description": "A Raid Hour featuring Raikou, Entei, and Suicune is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in five-star raids during this hour.",
+      "bonuses": [],
+      "pokemon": [],
+      "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+      "sources": [
+        {
+          "name": "primary",
+          "url": "https://leekduck.com/events/raidhour20270120",
+          "official": false
+        },
+        {
+          "name": "secondary",
+          "url": "https://leekduck.com/events/raidhour20270120",
+          "official": false
+        }
+      ],
+      "officialVerification": null,
+      "warnings": [],
+      "conflicts": [],
+      "firstSeen": "2026-12-15T15:19:18.258080+00:00",
+      "updatedAt": "2026-12-15T15:19:18.258080+00:00",
+      "change": "new",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
+      "lifecycle": "scheduled",
+      "descriptionKo": "라이코우, 엔테이, 스이쿤이 등장하는 레이드 아워가 현지 시간 오후 6시부터 7시까지 예정되어 있습니다. 이 시간 동안 해당 포켓몬이 5성 레이드에 더 자주 등장합니다.",
+      "descriptionTranslation": {
+        "state": "automatic",
+        "sourceHash": "1dc402480e7084bf660e4e4f043e2bab37a1dea7ce4b44d6b522bd50951ecb2b"
+      },
+      "bonusesKo": []
+    },
+    {
+      "id": "b9fd055df57f3817",
+      "name": "Goldeen, Remoraid, and Finneon 스포트라이트 아워",
+      "originalName": "Goldeen, Remoraid, and Finneon Spotlight Hour",
+      "translationComplete": false,
+      "category": "스포트라이트 아워",
+      "categoryOriginal": "Pokémon Spotlight Hour",
+      "raidType": "기타",
+      "start": "2027-01-21T18:00:00+09:00",
+      "end": "2027-01-21T19:00:00+09:00",
+      "rawStart": "2027-01-21T18:00:00",
+      "rawEnd": "2027-01-21T19:00:00",
+      "timeZoneType": "local",
+      "timeZone": "Asia/Seoul",
+      "region": "글로벌 / 한국",
+      "regional": false,
+      "description": "Goldeen, Remoraid, and Finneon will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 21. The special bonus is 2× Evolution XP.",
+      "bonuses": [],
+      "pokemon": [
+        {
+          "name": "Finneon",
+          "nameKo": "Finneon",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_456_00.png",
+          "shiny": true
+        },
+        {
+          "name": "Goldeen",
+          "nameKo": "Goldeen",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_118_00.png",
+          "shiny": true
+        },
+        {
+          "name": "Remoraid",
+          "nameKo": "Remoraid",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_223_00.png",
+          "shiny": true
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+      "sources": [
+        {
+          "name": "primary",
+          "url": "https://leekduck.com/events/pokemonspotlighthour2027-01-21",
+          "official": false
+        },
+        {
+          "name": "secondary",
+          "url": "https://leekduck.com/events/pokemonspotlighthour2027-01-21",
+          "official": false
+        }
+      ],
+      "officialVerification": null,
+      "warnings": [],
+      "conflicts": [],
+      "firstSeen": "2026-12-15T15:19:18.258080+00:00",
+      "updatedAt": "2026-12-15T15:19:18.258080+00:00",
+      "change": "new",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
+      "lifecycle": "scheduled",
+      "descriptionKo": "1월 21일 오후 6시부터 오후 7시(현지 시간)까지 골드, 초라기, 핑공이가 야생에서 더 자주 나타날 것입니다. 특별 보너스는 진화 XP 2배입니다.",
+      "descriptionTranslation": {
+        "state": "automatic",
+        "sourceHash": "1c8e6b4c3370d4f1b3cbbf5d9cefceba0b539e45a7ff1fe6ac1d8143cf93c57a"
       },
       "bonusesKo": []
     },
@@ -8935,12 +9787,59 @@
       "firstSeen": "2026-11-10T15:54:04.487408+00:00",
       "updatedAt": "2026-11-10T15:54:04.487408+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "맥스 배틀 데이 이벤트는 2027년 1월 23일 오후 2시부터 오후 5시까지 진행됩니다. 자세한 내용은 추후에 안내해 드리겠습니다.",
       "descriptionTranslation": {
         "state": "automatic",
         "sourceHash": "6f9ad68ba63f97eb5805575e8a078e263ecc68e4e9177e851a373531aeaa59c3"
+      },
+      "bonusesKo": []
+    },
+    {
+      "id": "825f237ebf47b90a",
+      "name": "다이맥스 Trapinch 맥스 먼데이",
+      "originalName": "Dynamax Trapinch during Max Monday",
+      "translationComplete": false,
+      "category": "맥스 먼데이",
+      "categoryOriginal": "Max Mondays",
+      "raidType": "다이맥스",
+      "start": "2027-01-25T06:00:00+09:00",
+      "end": "2027-01-25T21:00:00+09:00",
+      "rawStart": "2027-01-25T06:00:00",
+      "rawEnd": "2027-01-25T21:00:00",
+      "timeZoneType": "local",
+      "timeZone": "Asia/Seoul",
+      "region": "글로벌 / 한국",
+      "regional": false,
+      "description": "Dynamax Trapinch may appear in Max Battles from January 25, 2027 through January 31, 2027.\nDuring Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.\n- Power Spots will refresh more frequently.\n- Additional Power Spots will be active on Mondays compared to the rest of the week.\n- Max Battles will rotate to feature different Dynamax Pokémon.\n- Trapinch",
+      "bonuses": [],
+      "pokemon": [],
+      "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+      "sources": [
+        {
+          "name": "primary",
+          "url": "https://leekduck.com/events/max-mondays-2027-01-25",
+          "official": false
+        },
+        {
+          "name": "secondary",
+          "url": "https://leekduck.com/events/max-mondays-2027-01-25",
+          "official": false
+        }
+      ],
+      "officialVerification": null,
+      "warnings": [],
+      "conflicts": [],
+      "firstSeen": "2026-12-15T15:19:18.258080+00:00",
+      "updatedAt": "2026-12-15T15:19:18.258080+00:00",
+      "change": "new",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
+      "lifecycle": "scheduled",
+      "descriptionKo": "다이맥스 동굴짱이는 2027년 1월 25일부터 2027년 1월 31일까지 맥스 배틀에 등장할 수 있습니다.\n몽상 속 여행지 이벤트 기간 동안, 최대 배틀은 현지 시간으로 월요일 오전 6시부터 오후 9시까지 이용할 수 있습니다.\n- 파워 스팟이 더 자주 새로 고침됩니다.\n- 주중 다른 요일과 비교해 월요일에는 추가 파워 스팟이 활성화됩니다.\n- 맥스 배틀은 다양한 다이맥스 포켓몬이 등장하도록 교체됩니다.\n- 동굴짱이",
+      "descriptionTranslation": {
+        "state": "automatic",
+        "sourceHash": "d2325c2de552db760649df2a9663f1a4bbee4e89cf1146b2df2e300d821d8da1"
       },
       "bonusesKo": []
     },
@@ -8982,7 +9881,7 @@
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "나만의 경로 선택 이벤트가 없는 주간에는 시간제 리서치를 통해 나만의 방식으로 Pokémon GO를 탐험할 수 있습니다!\n'나만의 경로 선택' 시간 제한 리서치 주간에는 탐험, 포획, 배틀 중 하나의 경로를 선택할 수 있습니다. 선택하신 경로에 따라 한 주 동안 진행되는 시간 제한 리서치 과제와 보너스가 달라집니다.\n다른 트레이너와는 다른 연구 기회를 가질 수 있습니다.",
       "descriptionTranslation": {
@@ -9029,12 +9928,221 @@
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "그레이트 리그: 메가 에디션, 울트라 리그: 메가 에디션, 마스터 리그: 메가 에디션은 2027년 1월 26일 오후 1시부터 2027년 2월 2일 오후 1시(태평양 표준시 기준)까지 진행됩니다.\n또한 트레이너는 승리 보상으로 별가루 4배를 받게 됩니다(세트 종료 보상은 여기에 포함되지 않습니다).\n- 참가하려면 포켓몬의 CP가 1,500 이하이어야 합니다.\n- 메가진화한 포켓몬은 허용됩니다.\n- 참가하려면 포켓몬의 CP가 2,500 이하여야 합니다.\n- 메가진화한 포켓몬은 허용됩니다.\n- CP 한도 없음.\n- 메가진화한 포켓몬은 허용됩니다.",
       "descriptionTranslation": {
         "state": "automatic",
         "sourceHash": "e56c2e81e9bea98cf380cb947caa32efadb2742a5946b43498e0eb4a7994549f"
+      },
+      "bonusesKo": []
+    },
+    {
+      "id": "6732e1309c8a064b",
+      "name": "Mega Steelix 메가 레이드",
+      "originalName": "Mega Steelix in Mega Raids",
+      "translationComplete": false,
+      "category": "레이드",
+      "categoryOriginal": "Raid Battles",
+      "raidType": "메가",
+      "start": "2027-01-27T06:00:00+09:00",
+      "end": "2027-02-02T22:00:00+09:00",
+      "rawStart": "2027-01-27T06:00:00",
+      "rawEnd": "2027-02-02T22:00:00",
+      "timeZoneType": "local",
+      "timeZone": "Asia/Seoul",
+      "region": "글로벌 / 한국",
+      "regional": false,
+      "description": "Mega Steelix will appear in Mega Raids from January 27, 2027 through February 2, 2027.\nRaid bosses change at 6:00 a.m. local time.",
+      "bonuses": [],
+      "pokemon": [
+        {
+          "name": "Mega Steelix",
+          "nameKo": "Mega Steelix",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm208.fMEGA.s.icon.png",
+          "shiny": true
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
+      "sources": [
+        {
+          "name": "primary",
+          "url": "https://leekduck.com/events/mega-steelix-in-mega-raids-january-2027",
+          "official": false
+        },
+        {
+          "name": "secondary",
+          "url": "https://leekduck.com/events/mega-steelix-in-mega-raids-january-2027",
+          "official": false
+        }
+      ],
+      "officialVerification": null,
+      "warnings": [],
+      "conflicts": [],
+      "firstSeen": "2026-12-15T15:19:18.258080+00:00",
+      "updatedAt": "2026-12-15T15:19:18.258080+00:00",
+      "change": "new",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
+      "lifecycle": "scheduled",
+      "descriptionKo": null,
+      "descriptionTranslation": {
+        "state": "pending",
+        "sourceHash": "7e8e0bdafdd418940d7aa612a035a068d184128124746a99d7a1b037d4543d47"
+      },
+      "bonusesKo": []
+    },
+    {
+      "id": "7f4ba4f705670e4f",
+      "name": "Reshiram 전설 레이드",
+      "originalName": "Reshiram in 5-star Raid Battles",
+      "translationComplete": false,
+      "category": "레이드",
+      "categoryOriginal": "Raid Battles",
+      "raidType": "전설",
+      "start": "2027-01-27T06:00:00+09:00",
+      "end": "2027-02-02T22:00:00+09:00",
+      "rawStart": "2027-01-27T06:00:00",
+      "rawEnd": "2027-02-02T22:00:00",
+      "timeZoneType": "local",
+      "timeZone": "Asia/Seoul",
+      "region": "글로벌 / 한국",
+      "regional": false,
+      "description": "Reshiram will appear in five-star raid battles from January 27, 2027 through February 2, 2027.\nRaid bosses change at 6:00 a.m. local time.\nReshiram Raid Hour will take place on January 27 from 6:00 p.m. to 7:00 p.m. local time.",
+      "bonuses": [],
+      "pokemon": [
+        {
+          "name": "Reshiram",
+          "nameKo": "Reshiram",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_643_00.png",
+          "shiny": true
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/events/reshiram.jpg",
+      "sources": [
+        {
+          "name": "primary",
+          "url": "https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-2027",
+          "official": false
+        },
+        {
+          "name": "secondary",
+          "url": "https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-2027",
+          "official": false
+        }
+      ],
+      "officialVerification": null,
+      "warnings": [],
+      "conflicts": [],
+      "firstSeen": "2026-12-15T15:19:18.258080+00:00",
+      "updatedAt": "2026-12-15T15:19:18.258080+00:00",
+      "change": "new",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
+      "lifecycle": "scheduled",
+      "descriptionKo": null,
+      "descriptionTranslation": {
+        "state": "pending",
+        "sourceHash": "22592a6faf066e93ffbc4e7cd976636636b62f1af43a46306e682c28b780de6d"
+      },
+      "bonusesKo": []
+    },
+    {
+      "id": "54d85b0b578a8393",
+      "name": "Reshiram 레이드 아워",
+      "originalName": "Reshiram Raid Hour",
+      "translationComplete": false,
+      "category": "레이드 아워",
+      "categoryOriginal": "Raid Hour",
+      "raidType": "전설",
+      "start": "2027-01-27T18:00:00+09:00",
+      "end": "2027-01-27T19:00:00+09:00",
+      "rawStart": "2027-01-27T18:00:00",
+      "rawEnd": "2027-01-27T19:00:00",
+      "timeZoneType": "local",
+      "timeZone": "Asia/Seoul",
+      "region": "글로벌 / 한국",
+      "regional": false,
+      "description": "A Raid Hour featuring Reshiram is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in five-star raids during this hour.",
+      "bonuses": [],
+      "pokemon": [],
+      "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+      "sources": [
+        {
+          "name": "primary",
+          "url": "https://leekduck.com/events/raidhour20270127",
+          "official": false
+        },
+        {
+          "name": "secondary",
+          "url": "https://leekduck.com/events/raidhour20270127",
+          "official": false
+        }
+      ],
+      "officialVerification": null,
+      "warnings": [],
+      "conflicts": [],
+      "firstSeen": "2026-12-15T15:19:18.258080+00:00",
+      "updatedAt": "2026-12-15T15:19:18.258080+00:00",
+      "change": "new",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
+      "lifecycle": "scheduled",
+      "descriptionKo": null,
+      "descriptionTranslation": {
+        "state": "pending",
+        "sourceHash": "a8b3764a858108d963287cb8b8c613939b4e3e3c60b54eb0a31704baec7d4253"
+      },
+      "bonusesKo": []
+    },
+    {
+      "id": "e1caef1d9e27fa58",
+      "name": "Stunky 스포트라이트 아워",
+      "originalName": "Stunky Spotlight Hour",
+      "translationComplete": false,
+      "category": "스포트라이트 아워",
+      "categoryOriginal": "Pokémon Spotlight Hour",
+      "raidType": "기타",
+      "start": "2027-01-28T18:00:00+09:00",
+      "end": "2027-01-28T19:00:00+09:00",
+      "rawStart": "2027-01-28T18:00:00",
+      "rawEnd": "2027-01-28T19:00:00",
+      "timeZoneType": "local",
+      "timeZone": "Asia/Seoul",
+      "region": "글로벌 / 한국",
+      "regional": false,
+      "description": "Stunky will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 28. The special bonus is 2× Catch XP.",
+      "bonuses": [],
+      "pokemon": [
+        {
+          "name": "Stunky",
+          "nameKo": "Stunky",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_434_00.png",
+          "shiny": true
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+      "sources": [
+        {
+          "name": "primary",
+          "url": "https://leekduck.com/events/pokemonspotlighthour2027-01-28",
+          "official": false
+        },
+        {
+          "name": "secondary",
+          "url": "https://leekduck.com/events/pokemonspotlighthour2027-01-28",
+          "official": false
+        }
+      ],
+      "officialVerification": null,
+      "warnings": [],
+      "conflicts": [],
+      "firstSeen": "2026-12-15T15:19:18.258080+00:00",
+      "updatedAt": "2026-12-15T15:19:18.258080+00:00",
+      "change": "new",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
+      "lifecycle": "scheduled",
+      "descriptionKo": null,
+      "descriptionTranslation": {
+        "state": "pending",
+        "sourceHash": "b4b2c8fdfed594f7632d42c35dbdba77dcd1e615b65e158d4d88725b5691b361"
       },
       "bonusesKo": []
     },
@@ -9076,7 +10184,7 @@
       "firstSeen": "2026-11-10T15:54:04.487408+00:00",
       "updatedAt": "2026-11-10T15:54:04.487408+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "슈퍼 메가 레이드 데이 이벤트는 2027년 1월 30일 오후 2시부터 오후 5시까지 진행됩니다. 자세한 내용은 추후에 안내해 드리겠습니다.",
       "descriptionTranslation": {
@@ -9123,7 +10231,7 @@
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "슈퍼 리그: 메가 에디션과 마스터 리그는 2027년 2월 2일 오후 1시부터 2027년 2월 9일 오후 1시(태평양 표준시 기준)까지 진행됩니다.\n- 참가하려면 포켓몬의 CP가 1,500 이하이어야 합니다.\n- 메가진화한 포켓몬은 허용됩니다.\n- 모든 포켓몬이 대상입니다.",
       "descriptionTranslation": {
@@ -9170,7 +10278,7 @@
       "firstSeen": "2026-11-10T15:54:04.487408+00:00",
       "updatedAt": "2026-11-10T15:54:04.487408+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "2월 커뮤니티 데이 행사는 2027년 2월 6일 오후 2시부터 오후 5시까지 진행됩니다. 자세한 내용은 추후에 안내해 드리겠습니다.",
       "descriptionTranslation": {
@@ -9217,7 +10325,7 @@
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "슈퍼 리그: 메가 에디션, 러브 컵: 그레이트 리그 에디션, 2027 GO EUIC 컵은 2027년 2월 9일 오후 1시부터 2027년 2월 16일 오후 1시(태평양 표준시 기준)까지 진행됩니다.\n- 참가하려면 포켓몬의 CP가 2,500 이하이어야 합니다.\n- 메가진화한 포켓몬은 허용됩니다.\n- 참가하려면 포켓몬의 CP가 1,500 이하이어야 합니다.\n- 빨간색 또는 분홍색 포켓몬만 참여할 수 있습니다.\n- 참가하려면 포켓몬의 CP가 1,500 이하이어야 합니다.\n- 메가진화한 포켓몬은 허용됩니다.\n- 전기, 바위, 독, 얼음, 악 타입의 포켓몬만 참가할 수 있습니다.\n- 풀, 땅, 격투, 강철, 페어리 타입 포켓몬은 참여할 수 없습니다.\n다음 포켓몬은 사용할 수 없습니다.\n- 니드리나\n- 뿔충이\n- 랜턴\n- 마그카고\n- 동탁군\n- 메가 샤벨\n- 파치리스\n- 드래피온\n- 암팰리스\n- 악라곤\n- 메가마빌스\n- 보룡룡\n- 꼬지보리\n- 미뇽(운석폼)\n- 카르콜\n- 석탄산",
       "descriptionTranslation": {
@@ -9264,7 +10372,7 @@
       "firstSeen": "2026-11-10T15:54:04.487408+00:00",
       "updatedAt": "2026-11-10T15:54:04.487408+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "레이드 데이 이벤트는 2027년 2월 13일 오후 2시부터 오후 5시까지 진행됩니다. 자세한 내용은 추후 안내해 드리겠습니다.",
       "descriptionTranslation": {
@@ -9311,7 +10419,7 @@
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "나만의 경로 선택 이벤트가 없는 주간에는 시간제 리서치를 통해 나만의 방식으로 Pokémon GO를 탐험할 수 있습니다!\n'나만의 경로 선택' 시간 제한 리서치 주간에는 탐험, 포획, 배틀 중 하나의 경로를 선택할 수 있습니다. 선택하신 경로에 따라 한 주 동안 진행되는 시간 제한 리서치 과제와 보너스가 달라집니다.\n다른 트레이너와는 다른 연구 기회를 가질 수 있습니다.",
       "descriptionTranslation": {
@@ -9358,7 +10466,7 @@
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "마스터 리그: 메가 에디션, 메가 포획 컵: 그레이트 리그 에디션, 2027 GO EUIC 컵은 2027년 2월 16일 오후 1시부터 2027년 2월 23일 오후 1시(태평양 표준시 기준)까지 진행됩니다.\n또한 트레이너는 승리 보상으로 별의 먼지를 4배 더 받게 됩니다(세트 종료 보상은 여기에 포함되지 않습니다).\n- CP 한도 없음.\n- 메가진화한 포켓몬은 허용됩니다.\n- 참가하려면 포켓몬의 CP가 1,500 이하이어야 합니다.\n- 메가진화한 포켓몬은 허용됩니다.\n- 낮잠 여행지 시즌 동안 포획한 포켓몬만 참여할 수 있습니다.*\n- 환상의 포켓몬은 대상이 아닙니다.\n*포켓몬은 2026년 12월 1일 오후 1시부터 2027년 3월 2일 오후 1시(태평양 표준시 기준) 사이에 포획해야 합니다.\n- 참가하려면 포켓몬의 CP가 1,500 이하여야 합니다.\n- 메가진화한 포켓몬은 허용됩니다.\n- 전기, 바위, 독, 얼음, 악 타입의 포켓몬만 참가할 수 있습니다.\n- 풀, 땅, 격투, 강철, 페어리 타입의 포켓몬은 대상에서 제외됩니다.\n다음 포켓몬은 사용할 수 없습니다.\n- 니드리나\n- 뿔충이\n- 랜턴\n- 마그카고\n- 동탁군\n- 메가요가램\n- 파치리스\n- 드래피온\n- 암모킹\n- 악비르\n- 메가 마릴리\n- 보룡룡\n- 턱지다보\n- 미니류(운석폼)\n- 카르콜\n- 석탄산",
       "descriptionTranslation": {
@@ -9868,7 +10976,7 @@
       "firstSeen": "2026-10-24T06:29:59.796140+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "Pokémon GO 투어가 Pokémon Sun, Pokémon Moon, Pokémon Ultra Sun, Pokémon Ultra Moon의 알로라 지역을 기념하기 위해 돌아옵니다.\n일정: 2027년 2월 19~21일 장소: 대만 가오슝 러브리버베이 및 피어-2 아트센터 행사 시간: 매일 오전 9시~오후 5시(GMT+8) 티켓 가격: NT$818\n낮 시간대 이벤트 게임 플레이에는 오프라인 티켓이 필요합니다. 티켓은 선택한 이벤트 당일 1회에 한해 유효합니다. 선택 사항인 추가 옵션을 구매하면 도시 전역에서 게임을 즐길 수 있으며, 울트라 나이트는 별도로 판매됩니다.",
       "descriptionTranslation": {
@@ -10093,7 +11201,7 @@
       "firstSeen": "2026-12-03T20:56:17.604580+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "Pokémon GO 투어의 나이트 이벤트가 돌아왔습니다! 울트라 나이트는 낮에 진행되는 Pokémon GO 투어: 알로라 – 가오슝 체험이 끝난 후 열리는 유료 저녁 이벤트로, 특별한 게임 플레이, 엔터테인먼트, 사진 촬영 기회가 제공됩니다.\n일시: 2027년 2월 19~21일 장소: 대만 가오슝 러브리버베이 및 피어-2 아트센터 시간: 오후 5시~오후 7시(GMT+8) 추가 티켓 가격: NT$529\n울트라 나이트는 Pokémon GO 투어: 알로라 – 가오슝 기본 티켓의 추가 옵션입니다. 추가 티켓 가격은 NT$529.00(또는 현지 통화로 이에 상응하는 가격 등급에 해당 적용 세금 및 수수료를 더한 금액)이며, 트레이너는 밤마다 한 장씩 최대 3장까지 구매할 수 있습니다. 이벤트 게임 플레이는 추가 티켓에 명시된 날짜와 시간에만 아이허만과 피어-2 아트 센터 내에서 이용할 수 있습니다. 티켓은 환불이 불가능하며, 소진 시까지 구매할 수 있습니다.",
       "descriptionTranslation": {
@@ -10606,7 +11714,7 @@
       "firstSeen": "2026-10-24T06:29:59.796140+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "Pokémon GO Tour가 Pokémon Sun, Pokémon Moon, Pokémon Ultra Sun, Pokémon Ultra Moon의 알로라 지역을 기념하기 위해 돌아옵니다.\n일정: 2027년 2월 19~21일 장소: 로즈볼 스타디움 및 브룩사이드 골프 코스, 미국 캘리포니아주 로스앤젤레스 행사 시간: 매일 오전 9시~오후 5시(태평양 표준시) 티켓 가격: 미화 30달러\n낮 시간대 이벤트 게임 플레이에는 오프라인 티켓이 필요합니다. 티켓은 선택한 이벤트 당일 1회에 한해 유효합니다. 선택 사항인 추가 옵션을 구매하면 도시 전역에서 게임을 즐길 수 있으며, 울트라 나이트는 별도로 판매됩니다.",
       "descriptionTranslation": {
@@ -10831,7 +11939,7 @@
       "firstSeen": "2026-12-03T20:56:17.604580+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "Pokémon GO 투어의 야간 이벤트가 돌아왔습니다! 울트라 나이트는 낮에 진행되는 Pokémon GO 투어: 알로라 – 로스앤젤레스 이벤트가 끝난 후 진행되는 유료 저녁 이벤트로, 특별한 게임 플레이, 엔터테인먼트, 사진 촬영 기회가 제공됩니다.\n일시: 2027년 2월 19~21일 장소: 로즈볼 스타디움 및 브룩사이드 골프장(미국 캘리포니아주 로스앤젤레스) 시간: 오후 6시~오후 8시(태평양 표준시) 추가 티켓 가격: 미화 20달러\n울트라 나이트는 Pokémon GO 투어: 알로라 – 로스앤젤레스 기본 티켓의 추가 옵션입니다. 추가 티켓은 미화 20.00달러(또는 현지 통화로 이에 상응하는 가격 등급에 해당하는 금액에 관련 세금 및 수수료를 더한 금액)이며, 트레이너는 밤마다 한 장씩 최대 3장까지 구매할 수 있습니다. 이벤트 게임 플레이는 추가 티켓에 명시된 날짜와 시간에만 로즈볼 스타디움 내에서 가능합니다. 티켓은 환불이 불가능하며, 매진 시까지 구매할 수 있습니다.\n체크인: 티켓을 구매한 후 이벤트 스태프에게 보여줄 고유 패턴 코드를 받게 됩니다. 같은 날 주간 이벤트에 참석하는 경우, 로즈볼 스타디움에 처음 입장할 때 코드가 스캔되며, 현지 시간 오후 5시부터 오후 6시까지 스타디움 내에 머물면서 도시 전역 레이드에 참여할 수 있습니다. 울트라 나이트에만 참여하는 트레이너는 입장 전에 보안 검사를 받아야 합니다.",
       "descriptionTranslation": {
@@ -10881,7 +11989,7 @@
       "firstSeen": "2026-11-25T04:00:36.484731+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "슈퍼 리그: 메가 에디션, 하이퍼 리그: 메가 에디션, 마스터 리그: 메가 에디션, 메가 포획 컵: 슈퍼 리그 에디션은 2027년 2월 23일 오후 1시부터 2027년 3월 2일 오후 1시(태평양 표준시 기준)까지 진행됩니다.\n또한 트레이너는 승리 보상으로 별의 먼지를 4배 더 받게 됩니다(세트 종료 보상은 여기에 포함되지 않습니다).\n- 참가하려면 포켓몬의 CP가 1,500 이하이어야 합니다.\n- 메가진화한 포켓몬은 허용됩니다.\n- 참가하려면 포켓몬의 CP가 2,500 이하여야 합니다.\n- 메가진화한 포켓몬은 허용됩니다.\n- CP 한도 없음.\n- 메가진화한 포켓몬은 허용됩니다.\n- 참가하려면 포켓몬의 CP가 1,500 이하이어야 합니다.\n- 메가진화한 포켓몬은 허용됩니다.\n- 낮잠 여행지 시즌 동안 포획한 포켓몬만 참여 자격이 있습니다.*\n- 미지의 포켓몬은 대상이 아닙니다.\n*포켓몬은 2026년 12월 1일 오후 1시부터 2027년 3월 2일 오후 1시(태평양 표준시 기준) 사이에 포획해야 합니다.",
       "descriptionTranslation": {
@@ -11344,7 +12452,7 @@
       "firstSeen": "2026-10-24T06:29:59.796140+00:00",
       "updatedAt": "2026-12-03T20:56:17.604580+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "Pokémon GO Tour가 Pokémon Sun, Pokémon Moon, Pokémon Ultra Sun, Pokémon Ultra Moon의 알로라 지역을 기념하기 위해 돌아옵니다. 이 글로벌 이벤트에는 무료 게임 플레이와 선택적 유료 티켓이 포함됩니다.\n일시: 2027년 2월 27~28일 장소: 전 세계 행사 시간: 매일 현지 시간 오전 10시~오후 6시",
       "descriptionTranslation": {
@@ -11450,7 +12558,7 @@
       "firstSeen": "2026-10-24T06:29:59.796140+00:00",
       "updatedAt": "2026-10-24T06:29:59.796140+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "물병자리 에타 유성우가 내리는 밤, 별빛 아래를 탐험하며 포켓몬 GO에서 메테노를 만나 보세요!\n이벤트는 현지 시간 2027년 5월 3일 오후 5시부터 5월 8일 오후 11시 59분까지 진행됩니다.",
       "descriptionTranslation": {
@@ -11552,7 +12660,7 @@
       "firstSeen": "2026-10-24T06:29:59.796140+00:00",
       "updatedAt": "2026-10-24T06:29:59.796140+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "남쪽 물병자리 델타 유성우가 내리는 밤, 별빛 아래를 탐험하며 포켓몬 GO에서 메테노를 만나 보세요!\n이벤트는 현지 시간 2027년 7월 28일 오후 5시부터 8월 2일 오후 11시 59분까지 진행됩니다.",
       "descriptionTranslation": {
@@ -11654,7 +12762,7 @@
       "firstSeen": "2026-10-24T06:29:59.796140+00:00",
       "updatedAt": "2026-10-24T06:29:59.796140+00:00",
       "change": "unchanged",
-      "lastSeen": "2026-12-14T14:06:27.895376+00:00",
+      "lastSeen": "2026-12-15T15:19:18.258080+00:00",
       "lifecycle": "scheduled",
       "descriptionKo": "페르세우스자리 유성우가 내리는 밤, 별빛 아래를 탐험하며 포켓몬 GO에서 메테노를 만나 보세요!\n이벤트는 현지 시간 2027년 8월 10일 오후 5시부터 8월 15일 오후 11시 59분까지 진행됩니다.",
       "descriptionTranslation": {
