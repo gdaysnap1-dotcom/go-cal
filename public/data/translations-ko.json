@@ -879,8 +879,38 @@
       "text": "스컹탱은 1월 28일 현지 시간 오후 6시부터 오후 7시까지 야생에서 더 자주 나타날 것입니다. 특별 보너스는 2배의 포획 XP입니다.",
       "provider": "MyMemory",
       "sourceHash": "b4b2c8fdfed594f7632d42c35dbdba77dcd1e615b65e158d4d88725b5691b361"
+    },
+    "ce3cb58a66935abeeb75a143222f9452fda3ea048e1d747f036bdfda4a155f89": {
+      "text": "오싹한 유령의 기운이 다가옵니다! 메가 프릴라가 2027년 1월 9일 토요일 오후 2시부터 오후 5시(현지 시간)까지 진행되는 프릴라 슈퍼 메가 레이드 데이에 포켓몬 GO에 처음 등장합니다!",
+      "provider": "MyMemory",
+      "sourceHash": "ce3cb58a66935abeeb75a143222f9452fda3ea048e1d747f036bdfda4a155f89"
+    },
+    "cd96b2b754526b6e1a981ef92c3c352edf44f83b2a30dab7eb4c31dd5bd84b52": {
+      "text": "슈퍼 메가 레이드에서 추가로 획득하는 별의 모래 5,000개",
+      "provider": "MyMemory",
+      "sourceHash": "cd96b2b754526b6e1a981ef92c3c352edf44f83b2a30dab7eb4c31dd5bd84b52"
+    },
+    "bb846de3a89e244d4e682194dd373a5bd39e08e682dd965bc46e00649f02a06d": {
+      "text": "슈퍼 메가 레이드에서 추가로 5,000XP 획득",
+      "provider": "MyMemory",
+      "sourceHash": "bb846de3a89e244d4e682194dd373a5bd39e08e682dd965bc46e00649f02a06d"
+    },
+    "c53d2a7728278519635e157b3f46c4cb79d6d1585810eba4c116244d8c14a20e": {
+      "text": "슈퍼 메가 레이드에서 포획한 유키노오의 메가 레벨 1이 잠금 해제됩니다.",
+      "provider": "MyMemory",
+      "sourceHash": "c53d2a7728278519635e157b3f46c4cb79d6d1585810eba4c116244d8c14a20e"
+    },
+    "7a3080e30be63a3812ba1773e87ae6bbf8e6d690009bbc5082de59e4ab8e7f38": {
+      "text": "슈퍼 메가 레이드에서 빛나는 눈여아가를 만날 확률 증가",
+      "provider": "MyMemory",
+      "sourceHash": "7a3080e30be63a3812ba1773e87ae6bbf8e6d690009bbc5082de59e4ab8e7f38"
+    },
+    "88395b1d124ab008a708fd10b8686f64eb2633af0732342eb1ecc1fdd021db41": {
+      "text": "원격 레이드 한도가 2027년 1월 8일 금요일 오후 4시부터 1월 9일 토요일 오후 8시(태평양 표준시 기준)까지 20회로 상향 조정됩니다.",
+      "provider": "MyMemory",
+      "sourceHash": "88395b1d124ab008a708fd10b8686f64eb2633af0732342eb1ecc1fdd021db41"
     }
   },
-  "usageDay": "2026-12-17",
-  "usedCharacters": 0
+  "usageDay": "2026-12-18",
+  "usedCharacters": 533
 }
