@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "lastSuccess": "2026-12-19T00:11:33.380232+00:00",
-  "lastAttempt": "2026-12-19T00:11:33.380232+00:00",
+  "lastSuccess": "2026-12-19T05:13:41.871199+00:00",
+  "lastAttempt": "2026-12-19T05:13:41.871199+00:00",
   "state": "ok",
   "sources": {
     "primary": {
       "ok": true,
       "count": 76,
       "url": "https://raw.githubusercontent.com/zhenga8533/leak-duck/data/events.json",
-      "checkedAt": "2026-12-19T00:11:33.380232+00:00"
+      "checkedAt": "2026-12-19T05:13:41.871199+00:00"
     },
     "secondary": {
       "ok": true,
       "count": 77,
       "url": "https://raw.githubusercontent.com/bigfoott/ScrapedDuck/data/events.json",
-      "checkedAt": "2026-12-19T00:11:33.380232+00:00"
+      "checkedAt": "2026-12-19T05:13:41.871199+00:00"
     }
   },
   "translationPending": 0
