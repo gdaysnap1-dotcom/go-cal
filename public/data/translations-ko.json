@@ -909,8 +909,63 @@
       "text": "원격 레이드 한도가 2027년 1월 8일 금요일 오후 4시부터 1월 9일 토요일 오후 8시(태평양 표준시 기준)까지 20회로 상향 조정됩니다.",
       "provider": "MyMemory",
       "sourceHash": "88395b1d124ab008a708fd10b8686f64eb2633af0732342eb1ecc1fdd021db41"
+    },
+    "ceff0f6d27f46a359cd818ef0b75b4bfebe72cf31b220a8555d8a564ae42b644": {
+      "text": "레시라무와 행운의 장신구가 GO 패스: 1월에 새해를 맞이합니다!\n1월 GO 패스와 GO 패스 디럭스는 현지 시각 기준 2027년 1월 5일 오전 10시부터 2027년 2월 2일 오전 10시까지 구매하실 수 있습니다.",
+      "provider": "MyMemory",
+      "sourceHash": "ceff0f6d27f46a359cd818ef0b75b4bfebe72cf31b220a8555d8a564ae42b644"
+    },
+    "d2cabe86260e5d4f0de2bafa7f01e6fc123dbe855ca60f37dd3558b5d4963bf7": {
+      "text": "우정 레벨 상승에 따른 XP 증가",
+      "provider": "MyMemory",
+      "sourceHash": "d2cabe86260e5d4f0de2bafa7f01e6fc123dbe855ca60f37dd3558b5d4963bf7"
+    },
+    "244af5dae612af53ff26782a9ef7007883bed4e0cb558a8b3b3a7bfcaece2fb5": {
+      "text": "기가막스 인텔리레온이 2027년 1월 17일 일요일 오후 2시부터 오후 5시(현지 시간)까지 다시 등장합니다. 이 보충 이벤트는 GMT+8부터 GMT+14까지의 시간대에서만 이용할 수 있습니다.\nPokémon GO는 기술적 문제로 인해 12월 5일 맥스 배틀 데이에 트레이너들이 불편을 겪은 후 이 보상 이벤트를 발표했습니다.",
+      "provider": "MyMemory",
+      "sourceHash": "244af5dae612af53ff26782a9ef7007883bed4e0cb558a8b3b3a7bfcaece2fb5"
+    },
+    "1d835bd13f38489a8adeb355e309469dd0e4df46327a026049e1851081ef8b33": {
+      "text": "최대 파티클을 획득하기 위한 일반 도보 거리의 1/4",
+      "provider": "MyMemory",
+      "sourceHash": "1d835bd13f38489a8adeb355e309469dd0e4df46327a026049e1851081ef8b33"
+    },
+    "4b07ef2145da2d0f971685073ab71e0c843c08c6f3d5d275981185e2b7630b16": {
+      "text": "탐험을 통한 최대 입자 2배",
+      "provider": "MyMemory",
+      "sourceHash": "4b07ef2145da2d0f971685073ab71e0c843c08c6f3d5d275981185e2b7630b16"
+    },
+    "8d719be7addad6b6659c57dc7fa5e8655e02392cd8eb1eec5e356a30665fb0ef": {
+      "text": "최대 1,600개의 입자 수집",
+      "provider": "MyMemory",
+      "sourceHash": "8d719be7addad6b6659c57dc7fa5e8655e02392cd8eb1eec5e356a30665fb0ef"
+    },
+    "2202d8e069d2e30927a9f8bb76828a4ad4657b129a7ed199043086712b182923": {
+      "text": "더 많은 파워 스팟이 활성화됩니다.",
+      "provider": "MyMemory",
+      "sourceHash": "2202d8e069d2e30927a9f8bb76828a4ad4657b129a7ed199043086712b182923"
+    },
+    "665ddaff09dab5c2ec16e3d61ade1a36abbe89322cf079f6d103e59174d93520": {
+      "text": "파티 플레이 배틀에서 야돈왕이 포켓몬 GO에 처음 등장하며, 색이 다른 탕구리가 처음으로 등장합니다! 비오는 날 루어 모듈은 이벤트 테마의 포켓몬을 유인하며, 도도게바시와 바리목도가 레이드에 등장하고, 이벤트 GO 패스는 보상과 마일스톤 보너스를 제공합니다.\n이벤트는 현지 시각 기준 2027년 1월 19일 오전 10시부터 2027년 1월 25일 오후 8시까지 진행됩니다.",
+      "provider": "MyMemory",
+      "sourceHash": "665ddaff09dab5c2ec16e3d61ade1a36abbe89322cf079f6d103e59174d93520"
+    },
+    "faa79d61294d3d961e6dbc62bd5689858df1c7d2f205fa44be87caafd0016022": {
+      "text": "멋진 투구 또는 그 이상에 대해 2배의 XP",
+      "provider": "MyMemory",
+      "sourceHash": "faa79d61294d3d961e6dbc62bd5689858df1c7d2f205fa44be87caafd0016022"
+    },
+    "d065cf45fc22fe71e6ee87b7c5b4332fad8eb7646d7b6b4b027d438ca5ad9f62": {
+      "text": "GO 패스 디럭스: 레이드 배틀 승리 시 XP 2배",
+      "provider": "MyMemory",
+      "sourceHash": "d065cf45fc22fe71e6ee87b7c5b4332fad8eb7646d7b6b4b027d438ca5ad9f62"
+    },
+    "c4a5d5fb0afb84b62f5c13e5441f3f2f3dace0c53aaaaee3862975e8e0d7f8e9": {
+      "text": "이벤트 기간 동안 활성화된 비 오는 날 루어 모듈은 지속 시간이 2배가 됩니다.",
+      "provider": "MyMemory",
+      "sourceHash": "c4a5d5fb0afb84b62f5c13e5441f3f2f3dace0c53aaaaee3862975e8e0d7f8e9"
     }
   },
-  "usageDay": "2026-12-18",
-  "usedCharacters": 533
+  "usageDay": "2026-12-19",
+  "usedCharacters": 1195
 }
