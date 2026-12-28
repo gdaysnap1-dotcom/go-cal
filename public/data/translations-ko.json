@@ -979,8 +979,13 @@
       "text": "2026년 12월 25일 금요일에 Pokémon GO에 로그인하여 게임 내 뉴스에서 발표된 연말연시 선물 타임 리서치를 받으세요.\n5가지 임무가 모두 이미 완료되었습니다. 5가지 보상을 받아 롤리콜리와의 만남을 잠금 해제하세요. 2026년 12월 28일 월요일 오후 8시(현지 시간)까지 모든 보상을 수령하세요.",
       "provider": "MyMemory",
       "sourceHash": "ab709413ee8c349acced7693650bd0937876174a8126fb63330349ae94f4a29f"
+    },
+    "1596b50b0b6b1375fe2414c641788e536665b85bdef90ecbcebdcb0b46c5d93d": {
+      "text": "필드 리서치 및 시간제한 리서치에서 빛나는 캐이시, 빛나는 에이팜, 빛나는 팽도리 를 만날 확률 증가",
+      "provider": "MyMemory",
+      "sourceHash": "1596b50b0b6b1375fe2414c641788e536665b85bdef90ecbcebdcb0b46c5d93d"
     }
   },
-  "usageDay": "2026-12-27",
-  "usedCharacters": 0
+  "usageDay": "2026-12-28",
+  "usedCharacters": 111
 }
